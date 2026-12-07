@@ -4,7 +4,7 @@ Tags: certificate of analysis, laboratory testing, quality documentation
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 0.7.29
+Stable tag: 0.7.30
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -65,6 +65,9 @@ Private access/verification metadata and internal product relationship fields re
 5. Visit `/testing/` after publishing an eligible record.
 
 == Changelog ==
+
+= 0.7.30 =
+* The COA name for a product comes only from the COA Display Name field (Control writes it). The storefront title, which the theme now shows as a full name, no longer seeds a compound name, and the built-in GLP-3 R title map is removed. Without the field the product stays Needs Review. Resolve, connect, publish and QR routes are unchanged.
 
 = 0.4.0 =
 * Promoted the verified COA-7 release candidate to the stable 0.4.0 release without adding features or changing approved public/admin behavior.

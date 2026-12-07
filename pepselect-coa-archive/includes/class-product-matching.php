@@ -104,8 +104,11 @@ final class Product_Matching {
 	public function coa_name( $product_id ) {
 		$override = trim( (string) get_post_meta( $product_id, self::DISPLAY_NAME_META, true ) );
 		if ( '' !== $override ) { return array( 'value' => $override, 'source' => 'override', 'requires_review' => false ); }
-		$title = trim( (string) get_the_title( $product_id ) );
-		$mapping = apply_filters( 'pepselect_coa_scientific_name_mapping', array( 'GLP-3 R' => 'Retatrutide' ) );
+		// 0.7.30: the storefront title is display copy (theme filters rename it), so it
+		// never seeds a COA name. The raw stored title is only shown as a hint and
+		// always needs review. No default title map; the filter stays for opt-in use.
+		$title = trim( (string) get_post_field( 'post_title', $product_id, 'raw' ) );
+		$mapping = apply_filters( 'pepselect_coa_scientific_name_mapping', array() );
 		foreach ( (array) $mapping as $storefront => $scientific ) {
 			if ( 0 === strcasecmp( trim( (string) $storefront ), $title ) && '' !== trim( (string) $scientific ) ) {
 				return array( 'value' => sanitize_text_field( $scientific ), 'source' => 'mapping', 'requires_review' => false );
