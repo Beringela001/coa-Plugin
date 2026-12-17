@@ -87,3 +87,7 @@ Standalone exact-current report evidence, report navigation and0.7.30name-source
 Browser review of that fixture at1280×900 and390×844: prior-report disclosure expands, results/PDF/lab/page links visible, document width does not exceed viewport. Saved [desktop](retest-preview-2026-12-16/report-desktop.jpg) and [mobile](retest-preview-2026-12-16/report-mobile.jpg) images show the actual candidate template. Temporary viewport override reset. The full-page capture API failed; viewport captures succeeded.
 
 Read-only public check on December16: BPC compound still selects BP1026232JP as current and BP1026295JP under Upcoming Batches / Testing passed. This confirms public selection at inspection time, not installed0.7.30source identity. No live publication or deployment was attempted.
+
+Local PHP lint:130files passed. Built `dist/pepselect-coa-archive-0.7.31.zip`,124runtime files, SHA256 `6cf4ef517dfeba524205fbefc035d6121cb60a6fd87e390ece2a5af64a7227fd`; every packaged byte matches source and ZIP integrity passes. Package remains local and uninstalled. Both original BPC report routes and the matching `/product/bpc157-10/` resolve through public web reads; web results may be cached (current report result reported a five-day crawl age), so this is not fresh origin/hash verification.
+
+Graphify updated:1871nodes/3455edges/172communities. Diagnostics:zero missing/dangling endpoints or collapsed pairs;4self-loops remain. The graph is supporting navigation only, not completeness/deployment proof. Runtime source and native tests establish the contract.
