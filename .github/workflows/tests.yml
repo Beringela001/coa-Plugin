@@ -66,18 +66,11 @@ jobs:
 
       - name: Verify retest publication contract
         env:
-          COA_PREVIEW_DIR: /tmp/coa-preview
           WP_TESTS_DIR: /tmp/wordpress-tests-lib
           WP_TESTS_PHPUNIT_POLYFILLS_PATH: ${{ github.workspace }}/pepselect-coa-archive/vendor/yoast/phpunit-polyfills
         run: |
           php tests/coa-name-contract.php
           vendor/bin/phpunit --filter 'test_retest_' --testdox
-
-      - name: Save rendered retest review fixture
-        uses: actions/upload-artifact@v4
-        with:
-          name: retest-preview-php${{ matrix.php }}
-          path: /tmp/coa-preview
 
       - name: Run PHPUnit
         id: phpunit

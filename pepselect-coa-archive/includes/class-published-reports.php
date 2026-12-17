@@ -6,7 +6,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 /** Immutable published testing rounds on one physical batch and canonical URL. */
 final class Published_Reports {
 	const META = '_ps_coa_published_reports';
-	private static $view = array();
 	private static $raw_reads = false;
 
 	public static function register() {
@@ -31,11 +30,8 @@ final class Published_Reports {
 	public static function read_field( $value, $id, $key, $single ) {
 		if ( self::$raw_reads ) { return $value; }
 		if ( ! in_array( $key, self::fields(), true ) ) { return $value; }
-		if ( isset( self::$view[ $id ] ) ) { $fields = self::$view[ $id ]; }
-		else {
-			$state = self::state( $id );
-			$fields = isset( $state['reports'][ $state['latest_report_id'] ] ) ? $state['reports'][ $state['latest_report_id'] ]['fields'] : array();
-		}
+		$state = self::state( $id );
+		$fields = $state['reports'][ $state['latest_report_id'] ]['fields'] ?? array();
 		return array_key_exists( $key, $fields ) ? array( $fields[ $key ] ) : $value;
 	}
 
@@ -95,18 +91,4 @@ final class Published_Reports {
 		return new \WP_REST_Response( array( 'id' => $id, 'report_id' => $report_id, 'latest_report_id' => $state['latest_report_id'], 'replayed' => $replayed, 'reports' => $reports, 'warnings' => array() ), 200 );
 	}
 
-	/** Reuse the existing factual results renderer for previously published rounds. */
-	public static function history( $test, $compound, $view_model ) {
-		$state = self::state( $test->ID ); $history = array();
-		try {
-			foreach ( array_reverse( $state['reports'], true ) as $key => $report ) {
-				if ( $key === $state['latest_report_id'] ) { continue; }
-				self::$view[ $test->ID ] = $report['fields'];
-				$model = $view_model->report( $test, $compound );
-				$model['published_report_id'] = $key;
-				$history[] = $model;
-			}
-		} finally { unset( self::$view[ $test->ID ] ); }
-		return $history;
-	}
 }

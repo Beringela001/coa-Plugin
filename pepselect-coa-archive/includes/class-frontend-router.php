@@ -147,7 +147,7 @@ final class Frontend_Router {
 			$matching = array_values( array_filter( $matching, function ( $id ) { return (bool) $this->compounds->find_public_by_id( $id ); } ) );
 			$product_url = Report_Evidence::product_url( $compound->ID, $compound_model['woocommerce_product_url'], $matching );
 		}
-		return array( 'view' => 'report', 'template' => 'single-coa-report.php', 'canonical' => $this->view_model->test_url( $compound, $test ), 'archive_url' => $this->view_model->archive_url(), 'compound' => $compound_model, 'test' => $this->view_model->report( $test, $compound ), 'published_report_history' => Published_Reports::history( $test, $compound, $this->view_model ), 'current_report' => $current, 'current_product_url' => $product_url, 'previous_report' => $adjacent['previous'] ? $this->view_model->test_summary( $adjacent['previous'], $compound ) : null, 'next_report' => $adjacent['next'] ? $this->view_model->test_summary( $adjacent['next'], $compound ) : null );
+		return array( 'view' => 'report', 'template' => 'single-coa-report.php', 'canonical' => $this->view_model->test_url( $compound, $test ), 'archive_url' => $this->view_model->archive_url(), 'compound' => $compound_model, 'test' => $this->view_model->report( $test, $compound ), 'current_report' => $current, 'current_product_url' => $product_url, 'previous_report' => $adjacent['previous'] ? $this->view_model->test_summary( $adjacent['previous'], $compound ) : null, 'next_report' => $adjacent['next'] ? $this->view_model->test_summary( $adjacent['next'], $compound ) : null );
 	}
 
 	private function mark_404() {

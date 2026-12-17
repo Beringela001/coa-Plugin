@@ -315,10 +315,10 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 		$this->assertSame( (int) $old_pdf, $reports[0]['fields']['coa_pdf_id'] );
 		$this->assertSame( 98.5, $reports[0]['fields']['purity_percentage'] );
 		$this->assertArrayNotHasKey( 'request_hash', $reports[1] );
-		$history = PepSelect\COAArchive\Published_Reports::history( get_post( $id ), get_post( $compound ), $vm );
-		$this->assertCount( 1, $history );
-		$this->assertSame( '98.5', $history[0]['purity_percentage_display'] );
-		$this->assertSame( 99.8, get_post_meta( $id, 'purity_percentage', true ), 'History rendering must restore the latest round.' );
+		$history = $this->dispatch( 'GET', '/pepselect-coa/v1/coa-test/' . $id . '/reports', array() );
+		$this->assertSame( 200, $history->get_status() );
+		$this->assertSame( $reports, $history->get_data()['reports'] );
+		$this->assertSame( $body['report_id'], $history->get_data()['latest_report_id'] );
 		$read = $this->dispatch( 'GET', '/wp/v2/ps_coa_test/' . $id, array() );
 		$this->assertSame( 99.8, (float) $read->get_data()['meta']['purity_percentage'] );
 		$visibility = new PepSelect\COAArchive\Frontend_Visibility();
@@ -326,16 +326,12 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 		$ps_context = $router->build_report_by_ids( $compound, $id ); $ps_embedded = true;
 		$this->assertSame( $url, $ps_context['canonical'] );
 		ob_start(); include PEPSELECT_COA_ARCHIVE_DIR . 'templates/single-coa-report.php'; $html = ob_get_clean();
-		$this->assertStringContainsString( 'Previous published reports', $html );
-		$this->assertStringContainsString( esc_url( wp_get_attachment_url( $old_pdf ) ), $html );
+		$this->assertStringNotContainsString( 'Previous published reports', $html );
+		$this->assertStringNotContainsString( esc_url( wp_get_attachment_url( $old_pdf ) ), $html );
 		$this->assertStringContainsString( esc_url( wp_get_attachment_url( $body['fields']['coa_pdf_id'] ) ), $html );
-		$this->assertStringContainsString( '98.5', $html );
-		$this->assertStringContainsString( '99.8', $html );
-		if ( getenv( 'COA_PREVIEW_DIR' ) ) {
-			$dir = getenv( 'COA_PREVIEW_DIR' ); wp_mkdir_p( $dir );
-			$css = file_get_contents( PEPSELECT_COA_ARCHIVE_DIR . 'assets/css/pepselect-coa-frontend.css' ) . PepSelect\COAArchive\Design_Settings::inline_css();
-			file_put_contents( $dir . '/retest-report.html', '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retest report — fictional review fixture</title><style>' . $css . '</style><body>' . $html . '</body></html>' );
-		}
+		$this->assertStringNotContainsString( '98.5%', $html );
+		$this->assertStringContainsString( '99.8%', $html );
+		$this->assertSame( 1, substr_count( $html, 'data-coa-action="pdf"' ) );
 	}
 
 	public function test_retest_retry_is_idempotent_and_cannot_reselect_an_older_round() {
