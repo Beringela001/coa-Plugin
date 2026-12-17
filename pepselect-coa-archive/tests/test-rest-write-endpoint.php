@@ -415,9 +415,24 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 			$this->assertSame( 'complete', PepSelect\COAArchive\COA_Workflow::stage( $id ) );
 			$this->assertSame( 'approved', PepSelect\COAArchive\COA_Workflow::outcome( $id ) );
 			$this->assertSame( 'mg', get_post_meta( $id, 'content_unit', true ) );
+			$indexed = get_posts( array( 'post_type' => 'ps_coa_test', 'fields' => 'ids', 'meta_query' => array( array( 'key' => 'compound_id', 'value' => $compound ), array( 'key' => 'coa_status', 'value' => 'approved' ), array( 'key' => 'workflow_stage', 'value' => 'complete' ), array( 'key' => 'test_date', 'value' => '2026-12-15' ) ) ) );
+			$this->assertSame( array( $id ), $indexed, 'WordPress SQL filters must see the selected public report.' );
 			$repo = new PepSelect\COAArchive\COA_Test_Repository( new PepSelect\COAArchive\Frontend_Visibility() );
 			$this->assertCount( 1, $repo->all_for_compound( $compound ) );
 		}
+	}
+
+	public function test_retest_failed_baseline_becomes_approved_without_losing_failed_history() {
+		$compound = $this->compound(); $id = $this->failed_test( $compound, 'RETEST-FAILED', 'Original rejected outcome' );
+		update_post_meta( $id, 'test_date', '2026-01-01' );
+		$body = $this->retest_body();
+		$response = $this->dispatch( 'POST', '/pepselect-coa/v1/coa-test/' . $id . '/reports', $body );
+		$this->assertSame( 200, $response->get_status(), $this->explain( $response ) );
+		$this->assertSame( 'failed', $response->get_data()['reports'][0]['fields']['coa_status'] );
+		$this->assertSame( 'Original rejected outcome', $response->get_data()['reports'][0]['fields']['release_decision_note'] );
+		$indexed = get_posts( array( 'post_type' => 'ps_coa_test', 'fields' => 'ids', 'meta_query' => array( array( 'key' => 'compound_id', 'value' => $compound ), array( 'key' => 'coa_status', 'value' => 'approved' ) ) ) );
+		$this->assertSame( array( $id ), $indexed );
+		$this->assertFalse( (bool) get_post_meta( $id, 'is_current', true ) );
 	}
 
 	private function dispatch( $method, $route, array $body ) {

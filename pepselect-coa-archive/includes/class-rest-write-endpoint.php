@@ -50,7 +50,7 @@ final class REST_Write_Endpoint {
 	/** Declares create and update routes for both post types. @return void */
 	public function register_routes() {
 		register_rest_route( self::NAMESPACE_V1, self::ROUTE_TEST . '/(?P<id>\d+)/reports', array(
-			array( 'methods' => 'POST', 'callback' => array( $this, 'publish_report' ), 'permission_callback' => array( $this, 'can_edit_post' ) ),
+			array( 'methods' => 'POST', 'callback' => array( $this, 'publish_report' ), 'permission_callback' => array( $this, 'can_publish_report' ) ),
 			array( 'methods' => 'GET', 'callback' => array( $this, 'read_reports' ), 'permission_callback' => array( $this, 'can_edit_post' ) ),
 		) );
 		register_rest_route(
@@ -102,6 +102,12 @@ final class REST_Write_Endpoint {
 	public function can_edit_post( $request ) {
 		$post_id = absint( $request['id'] );
 		return current_user_can( 'edit_post', $post_id ) ? true : new \WP_Error( 'pepselect_coa_forbidden', __( 'You are not allowed to edit this record.', 'pepselect-coa-archive' ), array( 'status' => rest_authorization_required_code() ) );
+	}
+
+	public function can_publish_report( $request ) {
+		$edit = $this->can_edit_post( $request );
+		if ( is_wp_error( $edit ) ) { return $edit; }
+		return current_user_can( 'publish_ps_coas' ) ? true : Published_Reports::error( 'forbidden', 'You are not allowed to publish COA reports.', rest_authorization_required_code() );
 	}
 
 	/** @param \WP_REST_Request $request Request. @return \WP_REST_Response|\WP_Error */
