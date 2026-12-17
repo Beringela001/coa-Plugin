@@ -141,6 +141,7 @@ final class REST_Write_Endpoint {
 			$state = Published_Reports::state( $id );
 			if ( isset( $state['reports'][ $report_id ] ) ) {
 				if ( ! hash_equals( $state['reports'][ $report_id ]['request_hash'], $hash ) ) { return Published_Reports::error( 'conflict', 'This report_id has already been published with different evidence.', 409 ); }
+				Published_Reports::sync_indexes( $id );
 				if ( 'publish' !== get_post_status( $id ) ) {
 					$saved = wp_update_post( array( 'ID' => $id, 'post_status' => 'publish' ), true );
 					if ( is_wp_error( $saved ) ) { return $saved; }
@@ -168,6 +169,7 @@ final class REST_Write_Endpoint {
 			$state['latest_report_id'] = $report_id;
 			if ( $set_unit && ! update_post_meta( $id, 'content_unit', $submitted['content_unit'] ) ) { return Published_Reports::error( 'save_failed', 'The batch unit could not be saved.', 500 ); }
 			if ( ! update_post_meta( $id, Published_Reports::META, wp_slash( $state ) ) ) { return Published_Reports::error( 'save_failed', 'The report could not be saved. Retry with the same report_id.', 500 ); }
+			Published_Reports::sync_indexes( $id );
 			// Notify existing page/archive cache integrations only after the complete snapshot lands.
 			$saved = wp_update_post( array( 'ID' => $id, 'post_status' => 'publish' ), true );
 			if ( is_wp_error( $saved ) ) { return $saved; }

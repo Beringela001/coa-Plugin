@@ -7,6 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 final class Published_Reports {
 	const META = '_ps_coa_published_reports';
 	private static $view = array();
+	private static $raw_reads = false;
 
 	public static function register() {
 		add_filter( 'get_post_metadata', array( __CLASS__, 'read_field' ), 20, 4 );
@@ -28,6 +29,7 @@ final class Published_Reports {
 
 	/** One atomic metadata row is authoritative; no partially replaced public results. */
 	public static function read_field( $value, $id, $key, $single ) {
+		if ( self::$raw_reads ) { return $value; }
 		if ( ! in_array( $key, self::fields(), true ) ) { return $value; }
 		if ( isset( self::$view[ $id ] ) ) { $fields = self::$view[ $id ]; }
 		else {
@@ -73,6 +75,16 @@ final class Published_Reports {
 		$fields = array();
 		foreach ( self::fields() as $name ) { $fields[ $name ] = self::clean( $name, get_post_meta( $id, $name, true ) ); }
 		return $fields;
+	}
+
+	/** SQL admin filters still use these indexes; public evidence comes from the atomic snapshot. */
+	public static function sync_indexes( $id ) {
+		$state = self::state( $id );
+		if ( ! isset( $state['reports'][ $state['latest_report_id'] ] ) ) { return; }
+		self::$raw_reads = true;
+		try {
+			foreach ( array( 'coa_status', 'workflow_stage', 'test_date' ) as $name ) { update_post_meta( $id, $name, $state['reports'][ $state['latest_report_id'] ]['fields'][ $name ] ); }
+		} finally { self::$raw_reads = false; }
 	}
 
 	public static function response( $id, $report_id = '', $replayed = false ) {

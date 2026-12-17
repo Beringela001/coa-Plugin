@@ -9,6 +9,7 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 	public function set_up() {
 		parent::set_up();
 		do_action( 'init' );
+		( new PepSelect\COAArchive\COA_Test_Fields( new PepSelect\COAArchive\Dependencies() ) )->register_rest_meta();
 		$this->test_validation     = new PepSelect\COAArchive\COA_Test_Validation();
 		$this->compound_validation = new PepSelect\COAArchive\Compound_Validation();
 		$this->endpoint            = new PepSelect\COAArchive\REST_Write_Endpoint( $this->test_validation, $this->compound_validation, new PepSelect\COAArchive\COA_Test_Service() );
