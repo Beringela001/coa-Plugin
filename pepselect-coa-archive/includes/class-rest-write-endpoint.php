@@ -49,6 +49,10 @@ final class REST_Write_Endpoint {
 
 	/** Declares create and update routes for both post types. @return void */
 	public function register_routes() {
+		register_rest_route( self::NAMESPACE_V1, self::ROUTE_TEST . '/(?P<id>\d+)/reports', array(
+			array( 'methods' => 'POST', 'callback' => array( $this, 'publish_report' ), 'permission_callback' => array( $this, 'can_edit_post' ) ),
+			array( 'methods' => 'GET', 'callback' => array( $this, 'read_reports' ), 'permission_callback' => array( $this, 'can_edit_post' ) ),
+		) );
 		register_rest_route(
 			self::NAMESPACE_V1,
 			self::ROUTE_TEST,
@@ -104,7 +108,68 @@ final class REST_Write_Endpoint {
 	public function create_test( $request ) { return $this->write( $request, Post_Types::COA_TEST, 0 ); }
 
 	/** @param \WP_REST_Request $request Request. @return \WP_REST_Response|\WP_Error */
-	public function update_test( $request ) { return $this->write( $request, Post_Types::COA_TEST, absint( $request['id'] ) ); }
+	public function update_test( $request ) {
+		$id = absint( $request['id'] );
+		return Published_Reports::locked( $id, function () use ( $request, $id ) { return $this->write( $request, Post_Types::COA_TEST, $id ); } );
+	}
+
+	public function read_reports( $request ) {
+		$id = absint( $request['id'] );
+		return Post_Types::COA_TEST === get_post_type( $id ) ? Published_Reports::response( $id ) : Published_Reports::error( 'not_found', 'No such COA batch.', 404 );
+	}
+
+	/** Explicit publication only. The canonical post, physical identity and FIFO stay fixed. */
+	public function publish_report( $request ) {
+		$id = absint( $request['id'] );
+		return Published_Reports::locked( $id, function () use ( $request, $id ) {
+			if ( Post_Types::COA_TEST !== get_post_type( $id ) || ! in_array( get_post_status( $id ), array( 'publish', 'draft', 'pending' ), true ) || ! get_post_meta( $id, 'batch_number', true ) ) {
+				return Published_Reports::error( 'not_found', 'Select an existing COA batch before publishing its report.', 404 );
+			}
+			$body = $request->get_json_params();
+			if ( ! is_array( $body ) || array_diff( array_keys( $body ), array( 'report_id', 'fields' ) ) || ! isset( $body['report_id'], $body['fields'] ) || ! is_string( $body['report_id'] ) || ! preg_match( '/^[A-Za-z0-9][A-Za-z0-9_-]{0,119}$/D', $body['report_id'] ) || 0 === strpos( $body['report_id'], 'legacy-' ) || ! is_array( $body['fields'] ) ) {
+				return Published_Reports::error( 'payload', 'Supply an immutable report_id and a fields object.' );
+			}
+			$report_id = $body['report_id']; $submitted = $body['fields'];
+			$allowed = array_merge( Published_Reports::fields(), array( 'content_unit' ) );
+			if ( array_diff( array_keys( $submitted ), $allowed ) ) { return Published_Reports::error( 'fields', 'Report fields cannot change batch identity, inventory position or internal notes.' ); }
+			foreach ( $submitted as $key => $value ) {
+				if ( 'coa_page_images' === $key ? ( ! is_array( $value ) || array_filter( $value, 'is_array' ) || array_filter( $value, 'is_object' ) ) : ! is_scalar( $value ) && null !== $value ) { return Published_Reports::error( 'fields', 'Invalid report field value.' ); }
+			}
+			// Hash the canonical request, independent of current FIFO and inherited metadata.
+			ksort( $submitted );
+			$hash = hash( 'sha256', wp_json_encode( $submitted ) );
+			$state = Published_Reports::state( $id );
+			if ( isset( $state['reports'][ $report_id ] ) ) {
+				if ( ! hash_equals( $state['reports'][ $report_id ]['request_hash'], $hash ) ) { return Published_Reports::error( 'conflict', 'This report_id has already been published with different evidence.', 409 ); }
+				if ( 'publish' !== get_post_status( $id ) ) {
+					$saved = wp_update_post( array( 'ID' => $id, 'post_status' => 'publish' ), true );
+					if ( is_wp_error( $saved ) ) { return $saved; }
+				}
+				return Published_Reports::response( $id, $report_id, true );
+			}
+			if ( isset( $submitted['content_unit'] ) && $submitted['content_unit'] !== get_post_meta( $id, 'content_unit', true ) ) { return Published_Reports::error( 'identity', 'A retest cannot change the batch content unit.' ); }
+			if ( empty( $submitted['test_date'] ) || 'complete' !== ( $submitted['workflow_stage'] ?? '' ) || ! in_array( $submitted['coa_status'] ?? '', array( 'approved', 'failed' ), true ) || empty( $submitted['testing_lab'] ) || empty( $submitted['coa_pdf_id'] ) ) {
+				return Published_Reports::error( 'incomplete', 'A published report requires a test date, completed outcome, laboratory and original PDF.' );
+			}
+			$fields = array();
+			foreach ( Published_Reports::fields() as $name ) { $fields[ $name ] = $submitted[ $name ] ?? ( 'coa_page_images' === $name ? array() : '' ); }
+			$values = $this->merge_values( Post_Types::COA_TEST, $id, $fields );
+			$errors = $this->validate_test( $values, $id, 'publish' );
+			if ( $errors ) { return $this->invalid( $errors ); }
+			foreach ( $fields as $key => $value ) { $fields[ $key ] = Published_Reports::clean( $key, $value ); }
+			if ( ! $state['reports'] && 'publish' === get_post_status( $id ) && 'complete' === COA_Workflow::stage( $id ) && in_array( COA_Workflow::outcome( $id ), array( 'approved', 'failed' ), true ) ) {
+				$legacy_id = 'legacy-' . $id;
+				$state['reports'][ $legacy_id ] = array( 'report_id' => $legacy_id, 'published_at' => null, 'fields' => Published_Reports::snapshot( $id ) );
+			}
+			$state['reports'][ $report_id ] = array( 'report_id' => $report_id, 'published_at' => gmdate( 'c' ), 'request_hash' => $hash, 'fields' => $fields );
+			$state['latest_report_id'] = $report_id;
+			if ( ! update_post_meta( $id, Published_Reports::META, wp_slash( $state ) ) ) { return Published_Reports::error( 'save_failed', 'The report could not be saved. Retry with the same report_id.', 500 ); }
+			// Notify existing page/archive cache integrations only after the complete snapshot lands.
+			$saved = wp_update_post( array( 'ID' => $id, 'post_status' => 'publish' ), true );
+			if ( is_wp_error( $saved ) ) { return $saved; }
+			return Published_Reports::response( $id, $report_id );
+		} );
+	}
 
 	/** @param \WP_REST_Request $request Request. @return \WP_REST_Response|\WP_Error */
 	public function create_compound( $request ) { return $this->write( $request, Post_Types::COMPOUND, 0 ); }
@@ -127,6 +192,10 @@ final class REST_Write_Endpoint {
 		$body = $request->get_json_params();
 		if ( ! is_array( $body ) ) { $body = $request->get_body_params(); }
 		if ( ! is_array( $body ) ) { $body = array(); }
+		if ( $post_id && Post_Types::COA_TEST === $post_type ) {
+			$guard = Published_Reports::legacy_guard( $post_id, $body );
+			if ( is_wp_error( $guard ) ) { return $guard; }
+		}
 
 		$names     = self::field_names( $post_type );
 		$submitted = array_intersect_key( is_array( $body ) ? $body : array(), array_flip( $names ) );

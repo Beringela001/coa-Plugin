@@ -116,6 +116,7 @@ final class Plugin {
 		$this->compound_resolver->register();
 		$this->rest_write           = new REST_Write_Endpoint( $this->coa_test_validation, $this->compound_validation, $this->coa_test_service );
 		$this->rest_write->register();
+		Published_Reports::register();
 		REST_Write_Guard::register_hooks();
 		( new Design_Editor_Endpoint() )->register();
 		$this->product_carousel     = new Product_COA_Carousel( $this->product_matching, $compound_repository, $coa_test_repository, $frontend_view_model );

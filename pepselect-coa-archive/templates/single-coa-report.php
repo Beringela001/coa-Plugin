@@ -22,6 +22,7 @@ if ( ! $ps_embedded ) { get_header(); }
 	<?php if ( $test['batch_identity_photos'] ) { include pepselect_coa_template_path( 'partials/batch-identity-gallery.php' ); } ?>
 	<?php if ( $test['page_images'] ) { include pepselect_coa_template_path( 'partials/gallery-lightbox.php' ); } ?>
 	<?php if ( $test['lab_report_url'] || $test['pdf_url'] || $test['coa_number'] ) { include pepselect_coa_template_path( 'partials/laboratory-report-panel.php' ); } ?>
+	<?php include pepselect_coa_template_path( 'partials/published-report-history.php' ); ?>
 	<?php include pepselect_coa_template_path( 'partials/report-navigation.php' ); ?>
 </main>
 <?php if ( ! $ps_embedded ) { get_footer(); } ?>

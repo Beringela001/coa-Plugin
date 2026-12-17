@@ -292,6 +292,97 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 	}
 
 	/* -------------------------------------------------------- helpers */
+	public function test_retest_publication_preserves_url_identity_and_original_evidence() {
+		$compound = $this->compound(); $id = $this->approved_test( $compound, 'RETEST-STABLE' );
+		update_post_meta( $id, 'purity_percentage', 98.5 );
+		update_post_meta( $id, 'is_current', 1 );
+		$vm = new PepSelect\COAArchive\Frontend_View_Model();
+		$url = $vm->test_url( get_post( $compound ), get_post( $id ) );
+		$old_pdf = get_post_meta( $id, 'coa_pdf_id', true );
+		$body = $this->retest_body();
+		$response = $this->dispatch( 'POST', '/pepselect-coa/v1/coa-test/' . $id . '/reports', $body );
+		$this->assertSame( 200, $response->get_status(), $this->explain( $response ) );
+		$this->assertSame( $url, $vm->test_url( get_post( $compound ), get_post( $id ) ) );
+		$this->assertSame( 'RETEST-STABLE', get_post_meta( $id, 'batch_number', true ) );
+		$this->assertSame( '1', get_post_meta( $id, 'is_current', true ) );
+		$this->assertSame( 99.8, get_post_meta( $id, 'purity_percentage', true ) );
+		$this->assertSame( $body['fields']['coa_pdf_id'], get_post_meta( $id, 'coa_pdf_id', true ) );
+		$this->assertSame( $body['fields']['coa_page_images'], get_post_meta( $id, 'coa_page_images', true ) );
+		$this->assertSame( array( $body['fields']['coa_page_images'] ), get_post_meta( $id, 'coa_page_images', false ) );
+		$reports = $response->get_data()['reports'];
+		$this->assertCount( 2, $reports );
+		$this->assertSame( (int) $old_pdf, $reports[0]['fields']['coa_pdf_id'] );
+		$this->assertSame( 98.5, $reports[0]['fields']['purity_percentage'] );
+		$this->assertArrayNotHasKey( 'request_hash', $reports[1] );
+		$history = PepSelect\COAArchive\Published_Reports::history( get_post( $id ), get_post( $compound ), $vm );
+		$this->assertCount( 1, $history );
+		$this->assertSame( '98.5', $history[0]['purity_percentage_display'] );
+		$this->assertSame( 99.8, get_post_meta( $id, 'purity_percentage', true ), 'History rendering must restore the latest round.' );
+		$read = $this->dispatch( 'GET', '/wp/v2/ps_coa_test/' . $id, array() );
+		$this->assertSame( 99.8, (float) $read->get_data()['meta']['purity_percentage'] );
+	}
+
+	public function test_retest_retry_is_idempotent_and_cannot_reselect_an_older_round() {
+		$id = $this->approved_test( $this->compound(), 'RETEST-RETRY' ); $body = $this->retest_body();
+		$route = '/pepselect-coa/v1/coa-test/' . $id . '/reports';
+		$this->assertSame( 200, $this->dispatch( 'POST', $route, $body )->get_status() );
+		$repeat = $this->dispatch( 'POST', $route, $body );
+		$this->assertTrue( $repeat->get_data()['replayed'] );
+		$this->assertCount( 2, $repeat->get_data()['reports'] );
+		$next = $body; $next['report_id'] = 'round-3'; $next['fields']['test_date'] = '2026-12-16';
+		$this->assertSame( 200, $this->dispatch( 'POST', $route, $next )->get_status() );
+		$this->assertSame( 'round-3', $this->dispatch( 'POST', $route, $body )->get_data()['latest_report_id'] );
+		$body['fields']['purity_percentage'] = 95;
+		$this->assertSame( 409, $this->dispatch( 'POST', $route, $body )->get_status() );
+		$this->assertSame( '2026-12-16', get_post_meta( $id, 'test_date', true ) );
+	}
+
+	public function test_retest_legacy_reconcile_is_blocked_but_fifo_promotion_still_works() {
+		$id = $this->approved_test( $this->compound(), 'RETEST-FIFO' ); update_post_meta( $id, 'is_upcoming', 1 );
+		$route = '/pepselect-coa/v1/coa-test/' . $id;
+		$this->assertSame( 200, $this->dispatch( 'POST', $route . '/reports', $this->retest_body() )->get_status() );
+		$this->assertTrue( PepSelect\COAArchive\COA_Workflow::is_upcoming( $id ) );
+		$this->assertSame( 409, $this->dispatch( 'PATCH', $route, array( 'purity_percentage' => 50, 'test_date' => '2026-01-15' ) )->get_status() );
+		$this->assertSame( 409, $this->dispatch( 'PATCH', $route, array( 'public_notes' => 'Private draft' ) )->get_status() );
+		$this->assertSame( 200, $this->dispatch( 'PATCH', $route, array( 'is_current' => 1 ) )->get_status() );
+		$this->assertSame( '1', get_post_meta( $id, 'is_current', true ) );
+		$this->assertSame( '0', get_post_meta( $id, 'is_upcoming', true ) );
+		$this->assertSame( 99.8, get_post_meta( $id, 'purity_percentage', true ) );
+		$body = $this->retest_body(); $body['report_id'] = 'failed-round'; $body['fields']['coa_status'] = 'failed';
+		$this->assertSame( 400, $this->dispatch( 'POST', $route . '/reports', $body )->get_status() );
+		$this->assertCount( 2, PepSelect\COAArchive\Published_Reports::state( $id )['reports'] );
+	}
+
+	public function test_retest_omitted_evidence_is_cleared_and_never_borrowed_from_old_lab() {
+		$id = $this->approved_test( $this->compound(), 'RETEST-REPLACE' );
+		update_post_meta( $id, 'sterility_result', 'Old lab result' ); update_post_meta( $id, 'report_notes', 'Old public note' );
+		$body = $this->retest_body(); unset( $body['fields']['coa_page_images'] );
+		$response = $this->dispatch( 'POST', '/pepselect-coa/v1/coa-test/' . $id . '/reports', $body );
+		$this->assertSame( 200, $response->get_status(), $this->explain( $response ) );
+		$this->assertSame( '', get_post_meta( $id, 'sterility_result', true ) );
+		$this->assertSame( '', get_post_meta( $id, 'report_notes', true ) );
+		$this->assertSame( array(), get_post_meta( $id, 'coa_page_images', true ) );
+		$this->assertSame( '', get_post_meta( $id, 'lab_report_url', true ) );
+	}
+
+	public function test_retest_invalid_and_private_requests_leave_public_evidence_unchanged() {
+		$id = $this->approved_test( $this->compound(), 'RETEST-PRIVATE' ); $body = $this->retest_body();
+		$route = '/pepselect-coa/v1/coa-test/' . $id . '/reports';
+		$before = PepSelect\COAArchive\Published_Reports::snapshot( $id );
+		foreach ( array( array( 'workflow_stage' => 'in-testing' ), array( 'is_current' => 1 ), array( 'batch_number' => 'NEW-BATCH' ), array( 'coa_pdf_id' => 99999999 ), array( 'test_date' => 'invalid' ), array( 'internal_notes' => 'SECRET' ) ) as $invalid ) {
+			$bad = $body; $bad['fields'] = array_merge( $bad['fields'], $invalid );
+			$this->assertSame( 400, $this->dispatch( 'POST', $route, $bad )->get_status() );
+		}
+		wp_set_current_user( 0 );
+		$this->assertSame( 401, $this->dispatch( 'POST', $route, $body )->get_status() );
+		$this->assertSame( 401, $this->dispatch( 'GET', $route, array() )->get_status() );
+		$this->assertSame( $before, PepSelect\COAArchive\Published_Reports::snapshot( $id ) );
+		$this->assertSame( array(), PepSelect\COAArchive\Published_Reports::state( $id )['reports'] );
+	}
+
+	private function retest_body() {
+		return array( 'report_id' => 'round-2', 'fields' => array( 'test_date' => '2026-12-15', 'workflow_stage' => 'complete', 'coa_status' => 'approved', 'testing_lab' => 'janoshik', 'coa_pdf_id' => $this->pdf(), 'coa_page_images' => array( $this->image(), $this->image() ), 'purity_status' => 'pass', 'purity_percentage' => 99.8, 'vials_tested' => 2, 'coa_number' => 'RETEST-2' ) );
+	}
 
 	private function dispatch( $method, $route, array $body ) {
 		$request = new WP_REST_Request( $method, $route );

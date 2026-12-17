@@ -2,7 +2,7 @@ name: Tests
 
 on:
   push:
-    branches: [main, codex/coa-report-redesign, codex/upcoming-batches]
+    branches: [main, codex/coa-report-redesign, codex/upcoming-batches, codex/coa-retesting-20261216]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -63,6 +63,12 @@ jobs:
         run: |
           chmod +x bin/install-wp-tests.sh
           bin/install-wp-tests.sh wordpress_test root root 127.0.0.1 ${{ matrix.wp }}
+
+      - name: Verify retest publication contract
+        env:
+          WP_TESTS_DIR: /tmp/wordpress-tests-lib
+          WP_TESTS_PHPUNIT_POLYFILLS_PATH: ${{ github.workspace }}/pepselect-coa-archive/vendor/yoast/phpunit-polyfills
+        run: vendor/bin/phpunit --filter 'test_retest_' --testdox
 
       - name: Run PHPUnit
         id: phpunit
