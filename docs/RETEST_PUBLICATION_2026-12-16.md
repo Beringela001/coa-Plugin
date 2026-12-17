@@ -83,3 +83,29 @@ The full suite ran 366 tests and 2,353 assertions on each PHP version. Five were
 The local replacement package `dist/pepselect-coa-archive-0.7.31-original-layout.zip` contains 123 verified files. SHA-256 is `76cf2aee28391a666ffd306bf0a8a476be1b952d328d8ae1f608557fe15dfb02`. Graphify recorded 1,869 nodes and 3,454 edges with four self-loops and no dangling endpoints.
 
 Control and Website owners were notified. The Website coordinator owns shared notes. Hosted integration remains untested. Before deployment, verify installed source and recovery options and test on staging after Paulo authorizes deployment. Once a real retest is published, reverting to the old plugin alone could show stale evidence because it cannot read snapshots.
+
+## Deployed December 16, 2026 Eastern time
+
+This release supersedes the earlier preview and source-only status above. Following Paulo's approval in the Website chat, the COA owner installed the original-layout build from `6230b3e` on Staging and then Live. The version option, active plugin and HTTP pages all report 0.7.31. Control deployment is tracked separately by the Control and Website owners.
+
+### Installation and recovery
+
+Verified both WordPress homes, installed sources and design settings over SSH. Saved manual file archives outside the site with settings exports and compared every archived file to the installed hashes. Recovery covers the plugin and its settings only. No MyKinsta snapshot was deleted or created, and no database or site push was used. Keep all order and inventory data in place during recovery. Before reverting code, check for any newly published snapshots and coordinate with Control to avoid exposing stale evidence.
+
+| Environment | Starting version | Checkpoint UTC on Dec 17 | Original tar.gz SHA-256 | Installed manifest SHA-256 |
+| --- | --- | --- | --- | --- |
+| Staging | 0.7.30 | 04:49:25 | `eb1f798b9893cbb367162ee167731b3884505e5db2b2932f254b99cfadcf0e14` | `85640f87302ca910ba40ecbbe64ef85d1ba612ccff42dec15744636ad84fee29` |
+| Live | 0.7.29 | 04:55:59 | `39ec946e2e5e36636396da89b409825c961787e381d12befd6a4dd8aee5d622f` | `08c32b6b7a3d61cbf9237632e0e6a66149c3e36971889ca96fae12e03a6efd5d` |
+
+The verified ZIP above supplied only the changed files. Staging retained its line endings and composer.json. Live retained its existing documentation exclusions and received the 0.7.30 product matching change already on Staging. All 75 presentation files remained byte-identical to each site's own baseline. Both design settings matched. Readback verified all 124 Staging and 120 Live files. Manifest hashes cover sorted JSON maps of relative path to file SHA-256.
+
+### Joint checks
+
+Control used isolated SQLite records and the installed Staging WordPress REST handlers through SSH and WP-CLI with email, outbound HTTP and Woo webhook suppression. This exercised the actual publishing code and handlers, with a local transport adapter instead of production HTTP credentials.
+
+- An incomplete placeholder acquired its first report on the same URL with one history entry. A previously completed batch retained its original PDF in authenticated history and showed only the new evidence publicly. Both new report pages and their PDF links returned 200. Anonymous history requests returned 401.
+- The first run identified the physical unit readback mismatch. Control now checks the batch for that field. The corrected run verified the screen result, a held release on simulated mismatch and recovery by reading the same publication again. No duplicate publication was needed.
+- A stale evidence update returned 409. Upcoming, Current and neutral transitions returned 200 and preserved the selected evidence and history. All tagged fixtures and files were removed. Their three page URLs returned 404.
+- After the Live site cache purge, the testing archive, BPC-157 compound page and both batch pages returned 200 with the same text, markup structure, links and canonical URLs. Both existing PDF links returned PDF data. Anonymous history returned 401. Desktop and mobile user-agent requests agreed on all four pages and the product's main content, price, stock and COA links. Related product recommendations varied. The cart returned 200 and empty checkout redirected to cart as before.
+
+No actual retest was published. No Live stock, order or notification test was performed. The earlier suite caveats remain in the test record above.
