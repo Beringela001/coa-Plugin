@@ -320,6 +320,22 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 		$this->assertSame( 99.8, get_post_meta( $id, 'purity_percentage', true ), 'History rendering must restore the latest round.' );
 		$read = $this->dispatch( 'GET', '/wp/v2/ps_coa_test/' . $id, array() );
 		$this->assertSame( 99.8, (float) $read->get_data()['meta']['purity_percentage'] );
+		$visibility = new PepSelect\COAArchive\Frontend_Visibility();
+		$router = new PepSelect\COAArchive\Frontend_Router( new PepSelect\COAArchive\Frontend_Query(), new PepSelect\COAArchive\Compound_Repository( $visibility ), new PepSelect\COAArchive\COA_Test_Repository( $visibility ), $vm );
+		$ps_context = $router->build_report_by_ids( $compound, $id ); $ps_embedded = true;
+		$this->assertSame( $url, $ps_context['canonical'] );
+		ob_start(); include PEPSELECT_COA_ARCHIVE_DIR . 'templates/single-coa-report.php'; $html = ob_get_clean();
+		$this->assertStringContainsString( 'Previous published reports', $html );
+		$this->assertStringContainsString( esc_url( wp_get_attachment_url( $old_pdf ) ), $html );
+		$this->assertStringContainsString( esc_url( wp_get_attachment_url( $body['fields']['coa_pdf_id'] ) ), $html );
+		$this->assertStringContainsString( '98.5', $html );
+		$this->assertStringContainsString( '99.8', $html );
+		if ( getenv( 'COA_PREVIEW_DIR' ) ) {
+			$dir = getenv( 'COA_PREVIEW_DIR' ); wp_mkdir_p( $dir );
+			$css = '';
+			foreach ( glob( PEPSELECT_COA_ARCHIVE_DIR . 'assets/css/*.css' ) as $file ) { $css .= file_get_contents( $file ); }
+			file_put_contents( $dir . '/retest-report.html', '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retest report — fictional review fixture</title><style>' . $css . '</style><body>' . $html . '</body></html>' );
+		}
 	}
 
 	public function test_retest_retry_is_idempotent_and_cannot_reselect_an_older_round() {
