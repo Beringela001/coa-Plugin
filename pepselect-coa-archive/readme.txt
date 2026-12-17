@@ -66,6 +66,10 @@ Private access/verification metadata and internal product relationship fields re
 
 == Changelog ==
 
+= 0.7.31 =
+* Add explicit, authenticated testing-round publication on the existing batch URL, with immutable published history and idempotent retries.
+* Keep internal/unpublished rounds out of public history; preserve physical batch identity and current/upcoming FIFO updates.
+
 = 0.7.30 =
 * The COA name for a product comes only from the COA Display Name field (Control writes it). The storefront title, which the theme now shows as a full name, no longer seeds a compound name, and the built-in GLP-3 R title map is removed. Without the field the product stays Needs Review. Resolve, connect, publish and QR routes are unchanged.
 

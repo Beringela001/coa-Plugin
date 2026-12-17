@@ -333,8 +333,7 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 		$this->assertStringContainsString( '99.8', $html );
 		if ( getenv( 'COA_PREVIEW_DIR' ) ) {
 			$dir = getenv( 'COA_PREVIEW_DIR' ); wp_mkdir_p( $dir );
-			$css = '';
-			foreach ( glob( PEPSELECT_COA_ARCHIVE_DIR . 'assets/css/*.css' ) as $file ) { $css .= file_get_contents( $file ); }
+			$css = file_get_contents( PEPSELECT_COA_ARCHIVE_DIR . 'assets/css/pepselect-coa-frontend.css' ) . PepSelect\COAArchive\Design_Settings::inline_css();
 			file_put_contents( $dir . '/retest-report.html', '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retest report — fictional review fixture</title><style>' . $css . '</style><body>' . $html . '</body></html>' );
 		}
 	}
