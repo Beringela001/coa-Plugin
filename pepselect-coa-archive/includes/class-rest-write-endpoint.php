@@ -147,13 +147,16 @@ final class REST_Write_Endpoint {
 				}
 				return Published_Reports::response( $id, $report_id, true );
 			}
-			if ( isset( $submitted['content_unit'] ) && $submitted['content_unit'] !== get_post_meta( $id, 'content_unit', true ) ) { return Published_Reports::error( 'identity', 'A retest cannot change the batch content unit.' ); }
+			$stored_unit = get_post_meta( $id, 'content_unit', true );
+			$set_unit = isset( $submitted['content_unit'] ) && '' === $stored_unit && ! $state['reports'];
+			if ( isset( $submitted['content_unit'] ) && ! $set_unit && $submitted['content_unit'] !== $stored_unit ) { return Published_Reports::error( 'identity', 'A retest cannot change the batch content unit.' ); }
 			if ( empty( $submitted['test_date'] ) || 'complete' !== ( $submitted['workflow_stage'] ?? '' ) || ! in_array( $submitted['coa_status'] ?? '', array( 'approved', 'failed' ), true ) || empty( $submitted['testing_lab'] ) || empty( $submitted['coa_pdf_id'] ) ) {
 				return Published_Reports::error( 'incomplete', 'A published report requires a test date, completed outcome, laboratory and original PDF.' );
 			}
 			$fields = array();
 			foreach ( Published_Reports::fields() as $name ) { $fields[ $name ] = $submitted[ $name ] ?? ( 'coa_page_images' === $name ? array() : '' ); }
 			$values = $this->merge_values( Post_Types::COA_TEST, $id, $fields );
+			if ( $set_unit ) { $values['content_unit'] = $submitted['content_unit']; }
 			$errors = $this->validate_test( $values, $id, 'publish' );
 			if ( $errors ) { return $this->invalid( $errors ); }
 			foreach ( $fields as $key => $value ) { $fields[ $key ] = Published_Reports::clean( $key, $value ); }
@@ -163,6 +166,7 @@ final class REST_Write_Endpoint {
 			}
 			$state['reports'][ $report_id ] = array( 'report_id' => $report_id, 'published_at' => gmdate( 'c' ), 'request_hash' => $hash, 'fields' => $fields );
 			$state['latest_report_id'] = $report_id;
+			if ( $set_unit && ! update_post_meta( $id, 'content_unit', $submitted['content_unit'] ) ) { return Published_Reports::error( 'save_failed', 'The batch unit could not be saved.', 500 ); }
 			if ( ! update_post_meta( $id, Published_Reports::META, wp_slash( $state ) ) ) { return Published_Reports::error( 'save_failed', 'The report could not be saved. Retry with the same report_id.', 500 ); }
 			// Notify existing page/archive cache integrations only after the complete snapshot lands.
 			$saved = wp_update_post( array( 'ID' => $id, 'post_status' => 'publish' ), true );

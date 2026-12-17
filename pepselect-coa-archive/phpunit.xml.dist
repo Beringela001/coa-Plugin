@@ -6,6 +6,7 @@
       <exclude>tests/bootstrap.php</exclude>
       <exclude>tests/test-report-notes-standalone.php</exclude>
       <!-- Standalone contracts define WordPress stubs; run them separately. -->
+	  <exclude>tests/coa-name-contract.php</exclude>
       <exclude>tests/qr-correction-contract.php</exclude>
       <exclude>tests/llms-txt-exclusion-contract.php</exclude>
       <exclude>tests/report-evidence-contract.php</exclude>

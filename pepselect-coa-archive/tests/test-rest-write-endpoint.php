@@ -384,6 +384,25 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 		return array( 'report_id' => 'round-2', 'fields' => array( 'test_date' => '2026-12-15', 'workflow_stage' => 'complete', 'coa_status' => 'approved', 'testing_lab' => 'janoshik', 'coa_pdf_id' => $this->pdf(), 'coa_page_images' => array( $this->image(), $this->image() ), 'purity_status' => 'pass', 'purity_percentage' => 99.8, 'vials_tested' => 2, 'coa_number' => 'RETEST-2' ) );
 	}
 
+	public function test_retest_first_publication_does_not_publish_private_original_or_empty_history() {
+		foreach ( array( 'publish', 'draft' ) as $post_status ) {
+			$compound = $this->compound();
+			$id = $this->stored_test( $compound, 'RETEST-FIRST-' . $post_status, array( 'workflow_stage' => 'in-testing', 'coa_status' => 'pending', 'content_unit' => '', 'purity_percentage' => 10, 'report_notes' => 'UNPUBLISHED ORIGINAL', 'testing_lab' => 'ils-labs' ) );
+			wp_update_post( array( 'ID' => $id, 'post_status' => $post_status ) );
+			$body = $this->retest_body(); $body['fields']['content_unit'] = 'mg';
+			$response = $this->dispatch( 'POST', '/pepselect-coa/v1/coa-test/' . $id . '/reports', $body );
+			$this->assertSame( 200, $response->get_status(), $this->explain( $response ) );
+			$this->assertCount( 1, $response->get_data()['reports'] );
+			$this->assertStringNotContainsString( 'UNPUBLISHED ORIGINAL', wp_json_encode( $response->get_data() ) );
+			$this->assertSame( 'publish', get_post_status( $id ) );
+			$this->assertSame( 'complete', PepSelect\COAArchive\COA_Workflow::stage( $id ) );
+			$this->assertSame( 'approved', PepSelect\COAArchive\COA_Workflow::outcome( $id ) );
+			$this->assertSame( 'mg', get_post_meta( $id, 'content_unit', true ) );
+			$repo = new PepSelect\COAArchive\COA_Test_Repository( new PepSelect\COAArchive\Frontend_Visibility() );
+			$this->assertCount( 1, $repo->all_for_compound( $compound ) );
+		}
+	}
+
 	private function dispatch( $method, $route, array $body ) {
 		$request = new WP_REST_Request( $method, $route );
 		$request->add_header( 'content-type', 'application/json' );
