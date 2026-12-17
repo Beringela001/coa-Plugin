@@ -170,7 +170,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "coa_refinement_render_sanitize_text_field",
-      "community": 32,
+      "community": 169,
       "norm_label": "sanitize_text_field()"
     },
     {
@@ -260,7 +260,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "coa_refinement_render_absint",
-      "community": 22,
+      "community": 158,
       "norm_label": "absint()"
     },
     {
@@ -1278,7 +1278,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint",
-      "community": 62,
+      "community": 171,
       "norm_label": "class-archive-search-endpoint.php"
     },
     {
@@ -1288,7 +1288,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_construct",
-      "community": 62,
+      "community": 171,
       "norm_label": "__construct()"
     },
     {
@@ -1299,7 +1299,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-archive-search-endpoint.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_archive_search_endpoint_php_frontend_view_model",
-      "community": 62,
+      "community": 171,
       "norm_label": "frontend_view_model"
     },
     {
@@ -1310,7 +1310,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-archive-search-endpoint.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_archive_search_endpoint_php_frontend_visibility",
-      "community": 62,
+      "community": 171,
       "norm_label": "frontend_visibility"
     },
     {
@@ -1321,7 +1321,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-archive-search-endpoint.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_archive_search_endpoint_php_coa_test_repository",
-      "community": 62,
+      "community": 171,
       "norm_label": "coa_test_repository"
     },
     {
@@ -1331,7 +1331,7 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_register",
-      "community": 62,
+      "community": 171,
       "norm_label": "register()"
     },
     {
@@ -1341,7 +1341,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_register_route",
-      "community": 62,
+      "community": 171,
       "norm_label": "register_route()"
     },
     {
@@ -1351,7 +1351,7 @@
       "source_location": "L107",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_handle",
-      "community": 62,
+      "community": 171,
       "norm_label": "handle()"
     },
     {
@@ -1361,7 +1361,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_search_compounds",
-      "community": 62,
+      "community": 171,
       "norm_label": "search_compounds()"
     },
     {
@@ -1371,7 +1371,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_search_batches",
-      "community": 62,
+      "community": 171,
       "norm_label": "search_batches()"
     },
     {
@@ -1381,7 +1381,7 @@
       "source_location": "L277",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_resolve_compound_for_test",
-      "community": 62,
+      "community": 171,
       "norm_label": "resolve_compound_for_test()"
     },
     {
@@ -1391,7 +1391,7 @@
       "source_location": "L295",
       "_origin": "ast",
       "id": "includes_class_archive_search_endpoint_respond",
-      "community": 62,
+      "community": 171,
       "norm_label": "respond()"
     },
     {
@@ -1461,7 +1461,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_admin_workflow",
-      "community": 45,
+      "community": 34,
       "norm_label": "class-coa-admin-workflow.php"
     },
     {
@@ -1471,7 +1471,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_admin_workflow_coa_admin_workflow",
-      "community": 45,
+      "community": 34,
       "norm_label": "coa_admin_workflow"
     },
     {
@@ -1481,7 +1481,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_coa_admin_workflow_coa_admin_workflow_today",
-      "community": 45,
+      "community": 34,
       "norm_label": ".today()"
     },
     {
@@ -1492,7 +1492,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-coa-admin-workflow.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_coa_admin_workflow_php_datetimeimmutable",
-      "community": 45,
+      "community": 34,
       "norm_label": "datetimeimmutable"
     },
     {
@@ -1502,7 +1502,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "includes_class_coa_admin_workflow_coa_admin_workflow_parse_date",
-      "community": 45,
+      "community": 34,
       "norm_label": ".parse_date()"
     },
     {
@@ -1512,7 +1512,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "includes_class_coa_admin_workflow_coa_admin_workflow_timing",
-      "community": 45,
+      "community": 34,
       "norm_label": ".timing()"
     },
     {
@@ -1522,7 +1522,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "includes_class_coa_admin_workflow_coa_admin_workflow_stage_label",
-      "community": 45,
+      "community": 34,
       "norm_label": ".stage_label()"
     },
     {
@@ -1532,7 +1532,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "includes_class_coa_admin_workflow_coa_admin_workflow_stage_tone",
-      "community": 45,
+      "community": 34,
       "norm_label": ".stage_tone()"
     },
     {
@@ -1632,7 +1632,7 @@
       "source_location": "L113",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_apply_sort_clauses",
-      "community": 34,
+      "community": 11,
       "norm_label": ".apply_sort_clauses()"
     },
     {
@@ -1642,7 +1642,7 @@
       "source_location": "L132",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_prime_compound_cache",
-      "community": 34,
+      "community": 158,
       "norm_label": ".prime_compound_cache()"
     },
     {
@@ -1662,7 +1662,7 @@
       "source_location": "L165",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_stage_choices",
-      "community": 45,
+      "community": 34,
       "norm_label": ".stage_choices()"
     },
     {
@@ -1682,7 +1682,7 @@
       "source_location": "L174",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_status_indicator",
-      "community": 20,
+      "community": 34,
       "norm_label": ".status_indicator()"
     },
     {
@@ -1702,7 +1702,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields",
-      "community": 9,
+      "community": 7,
       "norm_label": "class-coa-test-fields.php"
     },
     {
@@ -1712,7 +1712,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields",
-      "community": 9,
+      "community": 7,
       "norm_label": "coa_test_fields"
     },
     {
@@ -1732,7 +1732,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_register",
-      "community": 9,
+      "community": 7,
       "norm_label": ".register()"
     },
     {
@@ -1742,7 +1742,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_register_rest_meta",
-      "community": 9,
+      "community": 7,
       "norm_label": ".register_rest_meta()"
     },
     {
@@ -1752,7 +1752,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_authorize_meta_edit",
-      "community": 9,
+      "community": 7,
       "norm_label": ".authorize_meta_edit()"
     },
     {
@@ -1762,7 +1762,7 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_fields",
-      "community": 9,
+      "community": 7,
       "norm_label": ".fields()"
     },
     {
@@ -1772,7 +1772,7 @@
       "source_location": "L161",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_labs",
-      "community": 9,
+      "community": 7,
       "norm_label": ".labs()"
     },
     {
@@ -1782,7 +1782,7 @@
       "source_location": "L163",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_statuses",
-      "community": 9,
+      "community": 7,
       "norm_label": ".statuses()"
     },
     {
@@ -1792,7 +1792,7 @@
       "source_location": "L165",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_accepted_statuses",
-      "community": 9,
+      "community": 7,
       "norm_label": ".accepted_statuses()"
     },
     {
@@ -1802,7 +1802,7 @@
       "source_location": "L167",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_vial_colors",
-      "community": 9,
+      "community": 7,
       "norm_label": ".vial_colors()"
     },
     {
@@ -1812,7 +1812,7 @@
       "source_location": "L169",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_result_choices",
-      "community": 9,
+      "community": 7,
       "norm_label": ".result_choices()"
     },
     {
@@ -1822,7 +1822,7 @@
       "source_location": "L171",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_fentanyl_choices",
-      "community": 9,
+      "community": 7,
       "norm_label": ".fentanyl_choices()"
     },
     {
@@ -1832,7 +1832,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_f",
-      "community": 9,
+      "community": 7,
       "norm_label": ".f()"
     },
     {
@@ -1842,7 +1842,7 @@
       "source_location": "L175",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_tab",
-      "community": 9,
+      "community": 7,
       "norm_label": ".tab()"
     },
     {
@@ -1852,7 +1852,7 @@
       "source_location": "L177",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_number",
-      "community": 9,
+      "community": 7,
       "norm_label": ".number()"
     },
     {
@@ -1862,7 +1862,7 @@
       "source_location": "L179",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_result",
-      "community": 9,
+      "community": 7,
       "norm_label": ".result()"
     },
     {
@@ -1872,7 +1872,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_test_form",
-      "community": 11,
+      "community": 9,
       "norm_label": "class-coa-test-form.php"
     },
     {
@@ -1882,7 +1882,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form",
-      "community": 11,
+      "community": 9,
       "norm_label": "coa_test_form"
     },
     {
@@ -1892,7 +1892,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_register_hooks",
-      "community": 11,
+      "community": 9,
       "norm_label": ".register_hooks()"
     },
     {
@@ -1902,7 +1902,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_register_featured_image_metabox",
-      "community": 11,
+      "community": 9,
       "norm_label": ".register_featured_image_metabox()"
     },
     {
@@ -1912,7 +1912,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_enqueue_assets",
-      "community": 11,
+      "community": 158,
       "norm_label": ".enqueue_assets()"
     },
     {
@@ -1922,7 +1922,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_preserve_legacy_status",
-      "community": 11,
+      "community": 158,
       "norm_label": ".preserve_legacy_status()"
     },
     {
@@ -1932,7 +1932,7 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_load_legacy_color",
-      "community": 11,
+      "community": 158,
       "norm_label": ".load_legacy_color()"
     },
     {
@@ -1942,7 +1942,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_load_normalized_stage",
-      "community": 11,
+      "community": 9,
       "norm_label": ".load_normalized_stage()"
     },
     {
@@ -1952,7 +1952,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_preserve_legacy_color_choice",
-      "community": 11,
+      "community": 158,
       "norm_label": ".preserve_legacy_color_choice()"
     },
     {
@@ -1962,7 +1962,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_field_available",
-      "community": 11,
+      "community": 9,
       "norm_label": ".field_available()"
     },
     {
@@ -1972,7 +1972,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_availability",
-      "community": 11,
+      "community": 9,
       "norm_label": ".availability()"
     },
     {
@@ -1982,7 +1982,7 @@
       "source_location": "L99",
       "_origin": "ast",
       "id": "includes_class_coa_test_form_coa_test_form_result_fields",
-      "community": 11,
+      "community": 9,
       "norm_label": ".result_fields()"
     },
     {
@@ -2153,7 +2153,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "includes_class_coa_test_repository_coa_test_repository_grouped_for_compounds",
-      "community": 22,
+      "community": 158,
       "norm_label": ".grouped_for_compounds()"
     },
     {
@@ -2183,7 +2183,7 @@
       "source_location": "L120",
       "_origin": "ast",
       "id": "includes_class_coa_test_repository_coa_test_repository_compound_ids_matching_public_batch",
-      "community": 39,
+      "community": 22,
       "norm_label": ".compound_ids_matching_public_batch()"
     },
     {
@@ -2223,7 +2223,7 @@
       "source_location": "L160",
       "_origin": "ast",
       "id": "includes_class_coa_test_repository_coa_test_repository_eligible_ids",
-      "community": 22,
+      "community": 158,
       "norm_label": ".eligible_ids()"
     },
     {
@@ -2273,7 +2273,7 @@
       "source_location": "L195",
       "_origin": "ast",
       "id": "includes_class_coa_test_repository_coa_test_repository_compare_product_carousel",
-      "community": 22,
+      "community": 158,
       "norm_label": ".compare_product_carousel()"
     },
     {
@@ -2303,7 +2303,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_test_service",
-      "community": 22,
+      "community": 172,
       "norm_label": "class-coa-test-service.php"
     },
     {
@@ -2313,7 +2313,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service",
-      "community": 22,
+      "community": 172,
       "norm_label": "coa_test_service"
     },
     {
@@ -2323,7 +2323,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_after_save",
-      "community": 22,
+      "community": 172,
       "norm_label": ".after_save()"
     },
     {
@@ -2333,7 +2333,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_after_compound_save",
-      "community": 22,
+      "community": 172,
       "norm_label": ".after_compound_save()"
     },
     {
@@ -2343,7 +2343,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_load_verification_url",
-      "community": 22,
+      "community": 158,
       "norm_label": ".load_verification_url()"
     },
     {
@@ -2363,7 +2363,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_render_workflow_notices",
-      "community": 22,
+      "community": 158,
       "norm_label": ".render_workflow_notices()"
     },
     {
@@ -2373,7 +2373,7 @@
       "source_location": "L76",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_clear_other_current_tests",
-      "community": 22,
+      "community": 172,
       "norm_label": ".clear_other_current_tests()"
     },
     {
@@ -2383,7 +2383,7 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_preserve_issued_identity",
-      "community": 22,
+      "community": 172,
       "norm_label": ".preserve_issued_identity()"
     },
     {
@@ -2393,7 +2393,7 @@
       "source_location": "L112",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_snapshot_issued_names",
-      "community": 22,
+      "community": 172,
       "norm_label": ".snapshot_issued_names()"
     },
     {
@@ -2403,7 +2403,7 @@
       "source_location": "L148",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_synchronize_title",
-      "community": 22,
+      "community": 172,
       "norm_label": ".synchronize_title()"
     },
     {
@@ -2413,7 +2413,7 @@
       "source_location": "L166",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_flag_future_date",
-      "community": 22,
+      "community": 172,
       "norm_label": ".flag_future_date()"
     },
     {
@@ -2423,7 +2423,7 @@
       "source_location": "L174",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_flag_workflow_guidance",
-      "community": 22,
+      "community": 172,
       "norm_label": ".flag_workflow_guidance()"
     },
     {
@@ -2433,7 +2433,7 @@
       "source_location": "L189",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_apply_ils_verification_default",
-      "community": 22,
+      "community": 172,
       "norm_label": ".apply_ils_verification_default()"
     },
     {
@@ -2503,7 +2503,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_sanitize",
-      "community": 158,
+      "community": 10,
       "norm_label": ".sanitize()"
     },
     {
@@ -2523,7 +2523,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_workflow_requirements",
-      "community": 9,
+      "community": 7,
       "norm_label": ".workflow_requirements()"
     },
     {
@@ -2533,7 +2533,7 @@
       "source_location": "L142",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_workflow_guidance",
-      "community": 22,
+      "community": 9,
       "norm_label": ".workflow_guidance()"
     },
     {
@@ -2563,7 +2563,7 @@
       "source_location": "L213",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_validate_duplicate",
-      "community": 22,
+      "community": 20,
       "norm_label": ".validate_duplicate()"
     },
     {
@@ -2663,7 +2663,7 @@
       "source_location": "L315",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_legacy_photo_exempt_ids",
-      "community": 56,
+      "community": 35,
       "norm_label": ".legacy_photo_exempt_ids()"
     },
     {
@@ -2853,7 +2853,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_requirements",
-      "community": 45,
+      "community": 7,
       "norm_label": "class-coa-workflow-requirements.php"
     },
     {
@@ -2863,7 +2863,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_requirements_coa_workflow_requirements",
-      "community": 45,
+      "community": 7,
       "norm_label": "coa_workflow_requirements"
     },
     {
@@ -2873,7 +2873,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_requirements_coa_workflow_requirements_register_hooks",
-      "community": 45,
+      "community": 7,
       "norm_label": ".register_hooks()"
     },
     {
@@ -2883,7 +2883,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_requirements_coa_workflow_requirements_register_metabox",
-      "community": 45,
+      "community": 7,
       "norm_label": ".register_metabox()"
     },
     {
@@ -2893,7 +2893,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_requirements_coa_workflow_requirements_enqueue_assets",
-      "community": 45,
+      "community": 7,
       "norm_label": ".enqueue_assets()"
     },
     {
@@ -2903,7 +2903,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_requirements_coa_workflow_requirements_render",
-      "community": 45,
+      "community": 7,
       "norm_label": ".render()"
     },
     {
@@ -2913,7 +2913,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_workflow",
-      "community": 22,
+      "community": 9,
       "norm_label": "class-coa-workflow.php"
     },
     {
@@ -2923,7 +2923,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_coa_workflow",
-      "community": 22,
+      "community": 9,
       "norm_label": "coa_workflow"
     },
     {
@@ -2933,7 +2933,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_coa_workflow_stages",
-      "community": 22,
+      "community": 9,
       "norm_label": ".stages()"
     },
     {
@@ -2943,7 +2943,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_coa_workflow_incoming_stages",
-      "community": 22,
+      "community": 9,
       "norm_label": ".incoming_stages()"
     },
     {
@@ -2983,7 +2983,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_coa_workflow_is_upcoming",
-      "community": 22,
+      "community": 9,
       "norm_label": ".is_upcoming()"
     },
     {
@@ -2993,7 +2993,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_coa_workflow_is_incoming_stage",
-      "community": 22,
+      "community": 9,
       "norm_label": ".is_incoming_stage()"
     },
     {
@@ -3003,7 +3003,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_coa_workflow_priority",
-      "community": 22,
+      "community": 9,
       "norm_label": ".priority()"
     },
     {
@@ -3053,7 +3053,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin_render_column",
-      "community": 11,
+      "community": 20,
       "norm_label": ".render_column()"
     },
     {
@@ -3254,7 +3254,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "includes_class_compound_repository_compound_repository_find_public_by_slug",
-      "community": 52,
+      "community": 35,
       "norm_label": ".find_public_by_slug()"
     },
     {
@@ -3274,7 +3274,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "includes_class_compound_repository_compound_repository_archive_page",
-      "community": 52,
+      "community": 158,
       "norm_label": ".archive_page()"
     },
     {
@@ -3284,7 +3284,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "includes_class_compound_repository_compound_repository_compare_compounds",
-      "community": 52,
+      "community": 158,
       "norm_label": ".compare_compounds()"
     },
     {
@@ -3534,7 +3534,7 @@
       "source_location": "L145",
       "_origin": "ast",
       "id": "includes_class_compound_validation_compound_validation_populate_empty_title",
-      "community": 32,
+      "community": 158,
       "norm_label": ".populate_empty_title()"
     },
     {
@@ -3945,7 +3945,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "includes_class_design_editor_design_editor_choices",
-      "community": 22,
+      "community": 158,
       "norm_label": ".choices()"
     },
     {
@@ -3955,7 +3955,7 @@
       "source_location": "L83",
       "_origin": "ast",
       "id": "includes_class_design_editor_design_editor_preview",
-      "community": 22,
+      "community": 158,
       "norm_label": ".preview()"
     },
     {
@@ -4025,7 +4025,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "includes_class_design_settings_admin_design_settings_admin_render_field",
-      "community": 20,
+      "community": 165,
       "norm_label": ".render_field()"
     },
     {
@@ -4035,7 +4035,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "includes_class_design_settings_admin_design_settings_admin_render_page",
-      "community": 20,
+      "community": 165,
       "norm_label": ".render_page()"
     },
     {
@@ -4175,7 +4175,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_frontend_query",
-      "community": 39,
+      "community": 52,
       "norm_label": "class-frontend-query.php"
     },
     {
@@ -4185,7 +4185,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query",
-      "community": 39,
+      "community": 52,
       "norm_label": "frontend_query"
     },
     {
@@ -4195,7 +4195,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_view",
-      "community": 39,
+      "community": 52,
       "norm_label": ".view()"
     },
     {
@@ -4205,7 +4205,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_compound_slug",
-      "community": 39,
+      "community": 35,
       "norm_label": ".compound_slug()"
     },
     {
@@ -4215,7 +4215,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_batch_slug",
-      "community": 39,
+      "community": 35,
       "norm_label": ".batch_slug()"
     },
     {
@@ -4225,7 +4225,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_page",
-      "community": 39,
+      "community": 52,
       "norm_label": ".page()"
     },
     {
@@ -4235,7 +4235,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_search",
-      "community": 39,
+      "community": 52,
       "norm_label": ".search()"
     },
     {
@@ -4245,7 +4245,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_normalize_search",
-      "community": 39,
+      "community": 52,
       "norm_label": ".normalize_search()"
     },
     {
@@ -4327,7 +4327,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_explicit_aliases",
-      "community": 56,
+      "community": 35,
       "norm_label": ".explicit_aliases()"
     },
     {
@@ -4337,7 +4337,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_record_former_slug",
-      "community": 39,
+      "community": 35,
       "norm_label": ".record_former_slug()"
     },
     {
@@ -4499,7 +4499,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "includes_class_frontend_router_frontend_router_filter_post_type_link",
-      "community": 22,
+      "community": 158,
       "norm_label": ".filter_post_type_link()"
     },
     {
@@ -5079,7 +5079,7 @@
       "source_location": "L428",
       "_origin": "ast",
       "id": "includes_class_frontend_view_model_frontend_view_model_vial_color",
-      "community": 9,
+      "community": 7,
       "norm_label": ".vial_color()"
     },
     {
@@ -5119,7 +5119,7 @@
       "source_location": "L433",
       "_origin": "ast",
       "id": "includes_class_frontend_view_model_frontend_view_model_batch_slug",
-      "community": 22,
+      "community": 158,
       "norm_label": ".batch_slug()"
     },
     {
@@ -5249,7 +5249,7 @@
       "source_location": "L573",
       "_origin": "ast",
       "id": "includes_class_frontend_view_model_frontend_view_model_http_url",
-      "community": 158,
+      "community": 10,
       "norm_label": ".http_url()"
     },
     {
@@ -5369,7 +5369,7 @@
       "source_location": "L612",
       "_origin": "ast",
       "id": "includes_class_frontend_view_model_frontend_view_model_compare_by_test_date",
-      "community": 22,
+      "community": 158,
       "norm_label": ".compare_by_test_date()"
     },
     {
@@ -5379,7 +5379,7 @@
       "source_location": "L620",
       "_origin": "ast",
       "id": "includes_class_frontend_view_model_frontend_view_model_compare_incoming",
-      "community": 22,
+      "community": 9,
       "norm_label": ".compare_incoming()"
     },
     {
@@ -5389,7 +5389,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility",
-      "community": 14,
+      "community": 9,
       "norm_label": "class-frontend-visibility.php"
     },
     {
@@ -5399,7 +5399,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility",
-      "community": 14,
+      "community": 9,
       "norm_label": "frontend_visibility"
     },
     {
@@ -5409,7 +5409,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_compound_public",
-      "community": 14,
+      "community": 9,
       "norm_label": ".is_compound_public()"
     },
     {
@@ -5419,7 +5419,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_test_public",
-      "community": 14,
+      "community": 9,
       "norm_label": ".is_test_public()"
     },
     {
@@ -5429,7 +5429,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_approved",
-      "community": 14,
+      "community": 9,
       "norm_label": ".is_approved()"
     },
     {
@@ -5439,7 +5439,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_incoming",
-      "community": 14,
+      "community": 9,
       "norm_label": ".is_incoming()"
     },
     {
@@ -5449,7 +5449,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_failed",
-      "community": 14,
+      "community": 9,
       "norm_label": ".is_failed()"
     },
     {
@@ -5459,7 +5459,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_truthy",
-      "community": 14,
+      "community": 9,
       "norm_label": ".truthy()"
     },
     {
@@ -5589,7 +5589,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "includes_class_post_types_post_types_render_conflict_notices",
-      "community": 20,
+      "community": 66,
       "norm_label": ".render_conflict_notices()"
     },
     {
@@ -5659,7 +5659,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "includes_class_product_coa_button_product_coa_button_construct",
-      "community": 155,
+      "community": 52,
       "norm_label": ".__construct()"
     },
     {
@@ -5670,7 +5670,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-product-coa-button.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_product_coa_button_php_coa_test_repository",
-      "community": 155,
+      "community": 52,
       "norm_label": "coa_test_repository"
     },
     {
@@ -5681,7 +5681,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-product-coa-button.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_product_coa_button_php_frontend_view_model",
-      "community": 155,
+      "community": 52,
       "norm_label": "frontend_view_model"
     },
     {
@@ -5781,7 +5781,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel_construct",
-      "community": 22,
+      "community": 52,
       "norm_label": ".__construct()"
     },
     {
@@ -5792,7 +5792,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-product-coa-carousel.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_product_coa_carousel_php_coa_test_repository",
-      "community": 22,
+      "community": 52,
       "norm_label": "coa_test_repository"
     },
     {
@@ -5803,7 +5803,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-product-coa-carousel.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_product_coa_carousel_php_frontend_view_model",
-      "community": 22,
+      "community": 52,
       "norm_label": "frontend_view_model"
     },
     {
@@ -5873,7 +5873,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin",
-      "community": 20,
+      "community": 169,
       "norm_label": "class-product-matching-admin.php"
     },
     {
@@ -5883,7 +5883,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin",
-      "community": 20,
+      "community": 169,
       "norm_label": "product_matching_admin"
     },
     {
@@ -5893,7 +5893,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_construct",
-      "community": 20,
+      "community": 169,
       "norm_label": ".__construct()"
     },
     {
@@ -5903,7 +5903,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_register_hooks",
-      "community": 20,
+      "community": 169,
       "norm_label": ".register_hooks()"
     },
     {
@@ -5913,7 +5913,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_register_page",
-      "community": 20,
+      "community": 165,
       "norm_label": ".register_page()"
     },
     {
@@ -5923,7 +5923,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_add_compound_box",
-      "community": 20,
+      "community": 165,
       "norm_label": ".add_compound_box()"
     },
     {
@@ -5933,7 +5933,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_add_product_box",
-      "community": 20,
+      "community": 165,
       "norm_label": ".add_product_box()"
     },
     {
@@ -5943,7 +5943,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_enqueue_assets",
-      "community": 20,
+      "community": 165,
       "norm_label": ".enqueue_assets()"
     },
     {
@@ -5953,7 +5953,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_render_compound_box",
-      "community": 20,
+      "community": 158,
       "norm_label": ".render_compound_box()"
     },
     {
@@ -5973,7 +5973,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_save_product_box",
-      "community": 32,
+      "community": 169,
       "norm_label": ".save_product_box()"
     },
     {
@@ -5983,7 +5983,7 @@
       "source_location": "L111",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_save_compound_box",
-      "community": 32,
+      "community": 169,
       "norm_label": ".save_compound_box()"
     },
     {
@@ -5993,7 +5993,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_render_saved_notice",
-      "community": 20,
+      "community": 169,
       "norm_label": ".render_saved_notice()"
     },
     {
@@ -6003,7 +6003,7 @@
       "source_location": "L130",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_ajax_search",
-      "community": 32,
+      "community": 169,
       "norm_label": ".ajax_search()"
     },
     {
@@ -6013,7 +6013,7 @@
       "source_location": "L137",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_handle_action",
-      "community": 20,
+      "community": 169,
       "norm_label": ".handle_action()"
     },
     {
@@ -6103,7 +6103,7 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_action_url",
-      "community": 20,
+      "community": 169,
       "norm_label": ".action_url()"
     },
     {
@@ -6113,7 +6113,7 @@
       "source_location": "L226",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_action_url_base",
-      "community": 20,
+      "community": 169,
       "norm_label": ".action_url_base()"
     },
     {
@@ -6123,7 +6123,7 @@
       "source_location": "L227",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_compound_public_url",
-      "community": 14,
+      "community": 39,
       "norm_label": ".compound_public_url()"
     },
     {
@@ -6133,7 +6133,7 @@
       "source_location": "L229",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_redirect_with_result",
-      "community": 20,
+      "community": 169,
       "norm_label": ".redirect_with_result()"
     },
     {
@@ -6143,7 +6143,7 @@
       "source_location": "L234",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_store_notice",
-      "community": 32,
+      "community": 169,
       "norm_label": ".store_notice()"
     },
     {
@@ -6153,7 +6153,7 @@
       "source_location": "L235",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_sync_message",
-      "community": 32,
+      "community": 169,
       "norm_label": ".sync_message()"
     },
     {
@@ -6233,7 +6233,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "includes_class_product_matching_product_matching_search",
-      "community": 32,
+      "community": 6,
       "norm_label": ".search()"
     },
     {
@@ -6293,7 +6293,7 @@
       "source_location": "L210",
       "_origin": "ast",
       "id": "includes_class_product_matching_product_matching_disconnect",
-      "community": 22,
+      "community": 158,
       "norm_label": ".disconnect()"
     },
     {
@@ -6430,7 +6430,7 @@
       "label": ".register()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L12",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_register",
       "community": 28,
@@ -6440,7 +6440,7 @@
       "label": ".fields()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L17",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_fields",
       "community": 28,
@@ -6450,7 +6450,7 @@
       "label": ".state()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L25",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_state",
       "community": 28,
@@ -6460,7 +6460,7 @@
       "label": ".read_field()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L31",
+      "source_location": "L30",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_read_field",
       "community": 28,
@@ -6470,7 +6470,7 @@
       "label": ".locked()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L43",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_locked",
       "community": 28,
@@ -6480,7 +6480,7 @@
       "label": ".error()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L53",
+      "source_location": "L49",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_error",
       "community": 28,
@@ -6490,7 +6490,7 @@
       "label": ".clean()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L57",
+      "source_location": "L53",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_clean",
       "community": 28,
@@ -6500,7 +6500,7 @@
       "label": ".legacy_guard()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L62",
+      "source_location": "L58",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_legacy_guard",
       "community": 28,
@@ -6510,7 +6510,7 @@
       "label": ".snapshot()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L74",
+      "source_location": "L70",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_snapshot",
       "community": 28,
@@ -6520,7 +6520,7 @@
       "label": ".sync_indexes()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L81",
+      "source_location": "L77",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_sync_indexes",
       "community": 28,
@@ -6530,21 +6530,11 @@
       "label": ".response()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L90",
+      "source_location": "L86",
       "_origin": "ast",
       "id": "includes_class_published_reports_published_reports_response",
       "community": 28,
       "norm_label": ".response()"
-    },
-    {
-      "label": ".history()",
-      "file_type": "code",
-      "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L99",
-      "_origin": "ast",
-      "id": "includes_class_published_reports_published_reports_history",
-      "community": 28,
-      "norm_label": ".history()"
     },
     {
       "label": "class-qr-redirects.php",
@@ -6553,7 +6543,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_qr_redirects",
-      "community": 14,
+      "community": 173,
       "norm_label": "class-qr-redirects.php"
     },
     {
@@ -6563,7 +6553,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_qr_redirects_qr_redirects",
-      "community": 14,
+      "community": 173,
       "norm_label": "qr_redirects"
     },
     {
@@ -6573,7 +6563,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "includes_class_qr_redirects_qr_redirects_register_hooks",
-      "community": 14,
+      "community": 173,
       "norm_label": ".register_hooks()"
     },
     {
@@ -6583,7 +6573,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "includes_class_qr_redirects_qr_redirects_maybe_redirect",
-      "community": 14,
+      "community": 173,
       "norm_label": ".maybe_redirect()"
     },
     {
@@ -6593,7 +6583,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "includes_class_qr_redirects_qr_redirects_destination_for_path",
-      "community": 14,
+      "community": 173,
       "norm_label": ".destination_for_path()"
     },
     {
@@ -6603,7 +6593,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "includes_class_qr_redirects_qr_redirects_current_961_destination",
-      "community": 14,
+      "community": 173,
       "norm_label": ".current_961_destination()"
     },
     {
@@ -6613,7 +6603,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_report_evidence",
-      "community": 171,
+      "community": 23,
       "norm_label": "class-report-evidence.php"
     },
     {
@@ -6623,7 +6613,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence",
-      "community": 171,
+      "community": 23,
       "norm_label": "report_evidence"
     },
     {
@@ -6633,7 +6623,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence_product_url",
-      "community": 171,
+      "community": 23,
       "norm_label": ".product_url()"
     },
     {
@@ -6643,7 +6633,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence_fentanyl",
-      "community": 171,
+      "community": 23,
       "norm_label": ".fentanyl()"
     },
     {
@@ -6653,7 +6643,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence_current_report",
-      "community": 171,
+      "community": 23,
       "norm_label": ".current_report()"
     },
     {
@@ -7560,16 +7550,6 @@
       "norm_label": "product-coa-card.php"
     },
     {
-      "label": "published-report-history.php",
-      "file_type": "code",
-      "source_file": "pepselect-coa-archive/templates/partials/published-report-history.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "partials_published_report_history",
-      "community": 169,
-      "norm_label": "published-report-history.php"
-    },
-    {
       "label": "report-current-path.php",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/templates/partials/report-current-path.php",
@@ -7796,7 +7776,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "tests_coa_name_contract_apply_filters",
-      "community": 56,
+      "community": 35,
       "norm_label": "apply_filters()"
     },
     {
@@ -7896,7 +7876,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "tests_llms_txt_exclusion_contract_sanitize_title",
-      "community": 39,
+      "community": 35,
       "norm_label": "sanitize_title()"
     },
     {
@@ -7926,7 +7906,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "tests_llms_txt_exclusion_contract_get_post",
-      "community": 14,
+      "community": 39,
       "norm_label": "get_post()"
     },
     {
@@ -7956,7 +7936,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "tests_llms_txt_exclusion_contract_get_posts",
-      "community": 22,
+      "community": 20,
       "norm_label": "get_posts()"
     },
     {
@@ -8006,7 +7986,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_qr_correction_contract",
-      "community": 14,
+      "community": 173,
       "norm_label": "qr-correction-contract.php"
     },
     {
@@ -8026,7 +8006,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "tests_qr_correction_contract_wp_parse_url",
-      "community": 14,
+      "community": 173,
       "norm_label": "wp_parse_url()"
     },
     {
@@ -8036,7 +8016,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "tests_qr_correction_contract_untrailingslashit",
-      "community": 14,
+      "community": 173,
       "norm_label": "untrailingslashit()"
     },
     {
@@ -8066,7 +8046,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract",
-      "community": 158,
+      "community": 10,
       "norm_label": "report-logo-url-contract.php"
     },
     {
@@ -8076,7 +8056,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_sanitize_key",
-      "community": 158,
+      "community": 10,
       "norm_label": "sanitize_key()"
     },
     {
@@ -8086,7 +8066,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_wp_http_validate_url",
-      "community": 158,
+      "community": 10,
       "norm_label": "wp_http_validate_url()"
     },
     {
@@ -8096,7 +8076,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_esc_url_raw",
-      "community": 158,
+      "community": 10,
       "norm_label": "esc_url_raw()"
     },
     {
@@ -8106,7 +8086,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_get_post_meta",
-      "community": 22,
+      "community": 158,
       "norm_label": "get_post_meta()"
     },
     {
@@ -8116,7 +8096,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_check_logo",
-      "community": 158,
+      "community": 10,
       "norm_label": "check_logo()"
     },
     {
@@ -8126,7 +8106,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_report_navigation_render_contract",
-      "community": 20,
+      "community": 165,
       "norm_label": "__()"
     },
     {
@@ -8156,7 +8136,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_report_navigation_render_contract_esc_html_e",
-      "community": 20,
+      "community": 165,
       "norm_label": "esc_html_e()"
     },
     {
@@ -8166,7 +8146,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "tests_report_navigation_render_contract_esc_attr_e",
-      "community": 20,
+      "community": 165,
       "norm_label": "esc_attr_e()"
     },
     {
@@ -8176,7 +8156,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tests_report_navigation_render_contract_render_path",
-      "community": 20,
+      "community": 165,
       "norm_label": "render_path()"
     },
     {
@@ -8186,7 +8166,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "tests_report_navigation_render_contract_check_render",
-      "community": 20,
+      "community": 165,
       "norm_label": "check_render()"
     },
     {
@@ -10116,7 +10096,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_coa_4f",
-      "community": 14,
+      "community": 45,
       "norm_label": "test-coa-4f.php"
     },
     {
@@ -10126,7 +10106,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test",
-      "community": 14,
+      "community": 45,
       "norm_label": "pepselect_coa_archive_coa_4f_test"
     },
     {
@@ -10136,7 +10116,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_set_up",
-      "community": 14,
+      "community": 45,
       "norm_label": ".set_up()"
     },
     {
@@ -10146,7 +10126,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_history_hero_uses_compound_image_and_keeps_batch_photo_on_report",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_history_hero_uses_compound_image_and_keeps_batch_photo_on_report()"
     },
     {
@@ -10156,7 +10136,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_incoming_image_is_scoped_and_missing_image_uses_local_placeholder",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_incoming_image_is_scoped_and_missing_image_uses_local_placeholder()"
     },
     {
@@ -10166,7 +10146,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_latest_history_report_has_fixed_truthful_seven_category_model",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_latest_history_report_has_fixed_truthful_seven_category_model()"
     },
     {
@@ -10176,7 +10156,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_previous_carousel_is_sorted_capped_and_non_destructive",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_previous_carousel_is_sorted_capped_and_non_destructive()"
     },
     {
@@ -10186,7 +10166,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_history_templates_include_all_sections_empty_states_and_accessible_carousel",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_history_templates_include_all_sections_empty_states_and_accessible_carousel()"
     },
     {
@@ -10196,7 +10176,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_coa_4f_1_carousel_polish_preserves_controls_behavior_and_card_structure",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_coa_4f_1_carousel_polish_preserves_controls_behavior_and_card_structure()"
     },
     {
@@ -10206,7 +10186,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_laboratory_logo_field_validation_priority_and_ils_fallback_are_wired",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_laboratory_logo_field_validation_priority_and_ils_fallback_are_wired()"
     },
     {
@@ -10216,7 +10196,7 @@
       "source_location": "L98",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_assets_routes_and_deferred_features_remain_scoped",
-      "community": 14,
+      "community": 45,
       "norm_label": ".test_assets_routes_and_deferred_features_remain_scoped()"
     },
     {
@@ -10226,7 +10206,7 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_router",
-      "community": 14,
+      "community": 45,
       "norm_label": ".router()"
     },
     {
@@ -10236,7 +10216,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_compound",
-      "community": 14,
+      "community": 45,
       "norm_label": ".compound()"
     },
     {
@@ -10246,7 +10226,7 @@
       "source_location": "L107",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_complete_test",
-      "community": 14,
+      "community": 45,
       "norm_label": ".complete_test()"
     },
     {
@@ -10256,7 +10236,7 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_incoming_test",
-      "community": 14,
+      "community": 45,
       "norm_label": ".incoming_test()"
     },
     {
@@ -10266,7 +10246,7 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_full_results",
-      "community": 14,
+      "community": 45,
       "norm_label": ".full_results()"
     },
     {
@@ -10276,7 +10256,7 @@
       "source_location": "L110",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_image",
-      "community": 14,
+      "community": 45,
       "norm_label": ".image()"
     },
     {
@@ -10286,7 +10266,7 @@
       "source_location": "L111",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_image_downsize_filter",
-      "community": 14,
+      "community": 45,
       "norm_label": ".image_downsize_filter()"
     },
     {
@@ -10836,7 +10816,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "pepselect_coa_archive_tests_test_coa_5b_1_php_tests_test_coa_5b_1",
-      "community": 14,
+      "community": 39,
       "norm_label": "test-coa-5b-1.php"
     },
     {
@@ -10846,7 +10826,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test",
-      "community": 14,
+      "community": 39,
       "norm_label": "pepselect_coa_archive_coa_5b_1_test"
     },
     {
@@ -10856,7 +10836,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_set_up",
-      "community": 14,
+      "community": 39,
       "norm_label": ".set_up()"
     },
     {
@@ -10866,7 +10846,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_tear_down",
-      "community": 14,
+      "community": 39,
       "norm_label": ".tear_down()"
     },
     {
@@ -10876,7 +10856,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_active_and_featured_explanations_are_exact",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_active_and_featured_explanations_are_exact()"
     },
     {
@@ -10886,7 +10866,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_inactive_featured_compound_and_its_tests_are_retained_but_not_public",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_inactive_featured_compound_and_its_tests_are_retained_but_not_public()"
     },
     {
@@ -10896,7 +10876,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_stage_validation_matches_batch_identity_matrix",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_stage_validation_matches_batch_identity_matrix()"
     },
     {
@@ -10906,7 +10886,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_title_rules_cover_early_verification_complete_approved_and_failed",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_title_rules_cover_early_verification_complete_approved_and_failed()"
     },
     {
@@ -10916,7 +10896,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_batch_change_updates_canonical_url_without_changing_post_slug",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_batch_change_updates_canonical_url_without_changing_post_slug()"
     },
     {
@@ -10926,7 +10906,7 @@
       "source_location": "L92",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_compound_display_name_change_updates_only_linked_test_titles",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_compound_display_name_change_updates_only_linked_test_titles()"
     },
     {
@@ -10936,7 +10916,7 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_issued_title_stays_while_incoming_title_follows_the_new_family",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_issued_title_stays_while_incoming_title_follows_the_new_family()"
     },
     {
@@ -10946,7 +10926,7 @@
       "source_location": "L141",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_title_sync_hook_and_csv_normal_save_contract_are_declared",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_title_sync_hook_and_csv_normal_save_contract_are_declared()"
     },
     {
@@ -10956,7 +10936,7 @@
       "source_location": "L157",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_post_stage",
-      "community": 14,
+      "community": 39,
       "norm_label": ".post_stage()"
     },
     {
@@ -10966,7 +10946,7 @@
       "source_location": "L158",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_validate",
-      "community": 14,
+      "community": 39,
       "norm_label": ".validate()"
     },
     {
@@ -10976,7 +10956,7 @@
       "source_location": "L159",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_compound",
-      "community": 14,
+      "community": 39,
       "norm_label": ".compound()"
     },
     {
@@ -10986,7 +10966,7 @@
       "source_location": "L160",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_record",
-      "community": 14,
+      "community": 39,
       "norm_label": ".test_record()"
     },
     {
@@ -16163,7 +16143,7 @@
       "label": ".test_retest_retry_is_idempotent_and_cannot_reselect_an_older_round()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L341",
+      "source_location": "L337",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_retry_is_idempotent_and_cannot_reselect_an_older_round",
       "community": 12,
@@ -16173,7 +16153,7 @@
       "label": ".test_retest_legacy_reconcile_is_blocked_but_fifo_promotion_still_works()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L356",
+      "source_location": "L352",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_legacy_reconcile_is_blocked_but_fifo_promotion_still_works",
       "community": 12,
@@ -16183,7 +16163,7 @@
       "label": ".test_retest_omitted_evidence_is_cleared_and_never_borrowed_from_old_lab()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L372",
+      "source_location": "L368",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_omitted_evidence_is_cleared_and_never_borrowed_from_old_lab",
       "community": 12,
@@ -16193,7 +16173,7 @@
       "label": ".test_retest_invalid_and_private_requests_leave_public_evidence_unchanged()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L384",
+      "source_location": "L380",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_invalid_and_private_requests_leave_public_evidence_unchanged",
       "community": 12,
@@ -16203,7 +16183,7 @@
       "label": ".retest_body()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L399",
+      "source_location": "L395",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_retest_body",
       "community": 12,
@@ -16213,7 +16193,7 @@
       "label": ".test_retest_first_publication_does_not_publish_private_original_or_empty_history()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L403",
+      "source_location": "L399",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_first_publication_does_not_publish_private_original_or_empty_history",
       "community": 12,
@@ -16223,7 +16203,7 @@
       "label": ".test_retest_failed_baseline_becomes_approved_without_losing_failed_history()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L424",
+      "source_location": "L420",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history",
       "community": 12,
@@ -16233,7 +16213,7 @@
       "label": ".dispatch()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L437",
+      "source_location": "L433",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_dispatch",
       "community": 12,
@@ -16243,7 +16223,7 @@
       "label": ".explain()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L444",
+      "source_location": "L440",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_explain",
       "community": 12,
@@ -16253,7 +16233,7 @@
       "label": ".compound()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L449",
+      "source_location": "L445",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_compound",
       "community": 12,
@@ -16263,7 +16243,7 @@
       "label": ".attachment()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L461",
+      "source_location": "L457",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_attachment",
       "community": 12,
@@ -16273,7 +16253,7 @@
       "label": ".image()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L467",
+      "source_location": "L463",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_image",
       "community": 12,
@@ -16283,7 +16263,7 @@
       "label": ".pdf()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L469",
+      "source_location": "L465",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_pdf",
       "community": 12,
@@ -16293,7 +16273,7 @@
       "label": ".failed_test()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L472",
+      "source_location": "L468",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_failed_test",
       "community": 12,
@@ -16303,7 +16283,7 @@
       "label": ".approved_test()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L477",
+      "source_location": "L473",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_approved_test",
       "community": 12,
@@ -16313,7 +16293,7 @@
       "label": ".stored_test()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
-      "source_location": "L499",
+      "source_location": "L495",
       "_origin": "ast",
       "id": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_stored_test",
       "community": 12,
@@ -16586,7 +16566,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "pepselect_coa_archive_tests_test_seo_sitemaps_php_tests_test_seo_sitemaps",
-      "community": 14,
+      "community": 174,
       "norm_label": "test-seo-sitemaps.php"
     },
     {
@@ -16596,7 +16576,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test",
-      "community": 14,
+      "community": 174,
       "norm_label": "pepselect_coa_archive_seo_sitemaps_test"
     },
     {
@@ -16606,7 +16586,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_set_up",
-      "community": 14,
+      "community": 174,
       "norm_label": ".set_up()"
     },
     {
@@ -16616,7 +16596,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_public_compound_and_report_use_real_testing_routes",
-      "community": 14,
+      "community": 174,
       "norm_label": ".test_public_compound_and_report_use_real_testing_routes()"
     },
     {
@@ -16626,7 +16606,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_private_invalid_and_ambiguous_records_are_excluded",
-      "community": 14,
+      "community": 174,
       "norm_label": ".test_private_invalid_and_ambiguous_records_are_excluded()"
     },
     {
@@ -16636,7 +16616,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_empty_compound_is_excluded_and_archive_is_added_once",
-      "community": 14,
+      "community": 174,
       "norm_label": ".test_empty_compound_is_excluded_and_archive_is_added_once()"
     },
     {
@@ -16646,7 +16626,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_compound",
-      "community": 14,
+      "community": 174,
       "norm_label": ".compound()"
     },
     {
@@ -16656,7 +16636,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_record",
-      "community": 14,
+      "community": 174,
       "norm_label": ".test_record()"
     },
     {
@@ -35304,16 +35284,6 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
-      "source_location": "L87",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "includes_class_published_reports_published_reports",
-      "target": "includes_class_published_reports_published_reports_history"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
       "source_location": "L60",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -35386,9 +35356,9 @@
       "source_file": "pepselect-coa-archive/includes/class-published-reports.php",
       "source_location": "L81",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_published_reports_published_reports",
-      "target": "includes_class_published_reports_published_reports_sync_indexes",
-      "confidence_score": 1.0
+      "target": "includes_class_published_reports_published_reports_sync_indexes"
     },
     {
       "relation": "calls",
@@ -35702,9 +35672,9 @@
       "source_file": "pepselect-coa-archive/includes/class-rest-write-endpoint.php",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_rest_write_endpoint_rest_write_endpoint",
-      "target": "includes_class_rest_write_endpoint_rest_write_endpoint_can_publish_report",
-      "confidence_score": 1.0
+      "target": "includes_class_rest_write_endpoint_rest_write_endpoint_can_publish_report"
     },
     {
       "relation": "method",
@@ -35925,9 +35895,9 @@
       "source_file": "pepselect-coa-archive/includes/class-rest-write-endpoint.php",
       "source_location": "L108",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_rest_write_endpoint_rest_write_endpoint_can_publish_report",
-      "target": "includes_class_rest_write_endpoint_rest_write_endpoint_can_edit_post",
-      "confidence_score": 1.0
+      "target": "includes_class_rest_write_endpoint_rest_write_endpoint_can_edit_post"
     },
     {
       "relation": "calls",
@@ -51638,9 +51608,9 @@
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
       "source_location": "L424",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test",
-      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history",
-      "confidence_score": 1.0
+      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history"
     },
     {
       "relation": "method",
@@ -52670,9 +52640,9 @@
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
       "source_location": "L427",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history",
-      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_retest_body",
-      "confidence_score": 1.0
+      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_retest_body"
     },
     {
       "relation": "calls",
@@ -52736,9 +52706,9 @@
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
       "source_location": "L425",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history",
-      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_compound",
-      "confidence_score": 1.0
+      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_compound"
     },
     {
       "relation": "calls",
@@ -52747,9 +52717,9 @@
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
       "source_location": "L428",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history",
-      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_dispatch",
-      "confidence_score": 1.0
+      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_dispatch"
     },
     {
       "relation": "calls",
@@ -52758,9 +52728,9 @@
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
       "source_location": "L429",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history",
-      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_explain",
-      "confidence_score": 1.0
+      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_explain"
     },
     {
       "relation": "calls",
@@ -52769,9 +52739,9 @@
       "source_file": "pepselect-coa-archive/tests/test-rest-write-endpoint.php",
       "source_location": "L425",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_test_retest_failed_baseline_becomes_approved_without_losing_failed_history",
-      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_failed_test",
-      "confidence_score": 1.0
+      "target": "tests_test_rest_write_endpoint_pepselect_coa_archive_rest_write_endpoint_test_failed_test"
     },
     {
       "relation": "calls",
@@ -53701,9 +53671,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16",
-      "target": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026"
     },
     {
       "relation": "contains",
@@ -53711,9 +53681,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026",
-      "target": "docs_retest_publication_2026_12_16_api_contract",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_api_contract"
     },
     {
       "relation": "contains",
@@ -53721,9 +53691,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026",
-      "target": "docs_retest_publication_2026_12_16_reproduced_gap_and_implementation",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_reproduced_gap_and_implementation"
     },
     {
       "relation": "contains",
@@ -53731,9 +53701,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026",
-      "target": "docs_retest_publication_2026_12_16_verification_and_release_limits",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_verification_and_release_limits"
     },
     {
       "relation": "contains",
@@ -53741,9 +53711,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L81",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026",
-      "target": "docs_retest_publication_2026_12_16_verified_candidate_checkpoint",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_verified_candidate_checkpoint"
     },
     {
       "relation": "contains",
@@ -55047,5 +55017,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "54b9bc68cc6a2c6446938669ac53b990bee447a5"
+  "built_at_commit": "6230b3e6ff25d8b4e7139daca9f35bc193cca4fd"
 }

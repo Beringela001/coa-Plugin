@@ -200,8 +200,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-frontend-router.php": {
-    "mtime": 1797478612.1167865,
-    "ast_hash": "540ba6a857b1b3d4181471b927f47709",
+    "mtime": 1797479850.5799248,
+    "ast_hash": "19032cd77089aad3e1ebf4490721469b",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-frontend-template-loader.php": {
@@ -505,8 +505,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/single-coa-report.php": {
-    "mtime": 1797478508.4815247,
-    "ast_hash": "9884d647e1cd3cebcef228ccba024816",
+    "mtime": 1797479850.5809288,
+    "ast_hash": "6f86af9d2f1025156156b0571d5e8c1d",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/single-compound-history.php": {
@@ -705,8 +705,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/test-rest-write-endpoint.php": {
-    "mtime": 1797479396.2644272,
-    "ast_hash": "4dd2160bfdead04ad282bc2bb8add166",
+    "mtime": 1797479882.4832232,
+    "ast_hash": "a7b3b9cc046f27a803de8fba73f99712",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/test-seo-guide-callout.js": {
@@ -735,8 +735,8 @@
     "semantic_hash": ""
   },
   ".github/workflows/tests.yml": {
-    "mtime": 1797478902.3614433,
-    "ast_hash": "77b4129626ed7620f8d804bbfbfd5097",
+    "mtime": 1797479882.4832232,
+    "ast_hash": "3bf6c2574b8ebc86bc3ca631021cd542",
     "semantic_hash": ""
   },
   "docs/LIVE-NAD-QR-0.7.8-2026-09-05.md": {
@@ -1140,13 +1140,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-published-reports.php": {
-    "mtime": 1797479033.0458052,
-    "ast_hash": "a46a5303d81a80295ed1e4e81d3bd075",
-    "semantic_hash": ""
-  },
-  "pepselect-coa-archive/templates/partials/published-report-history.php": {
-    "mtime": 1797479160.4305236,
-    "ast_hash": "ae7b2f41858c49cccc6c3587fa2ff6fb",
+    "mtime": 1797479882.4832232,
+    "ast_hash": "93109165183f87dfa7afb34fbac361c5",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/coa-name-contract.php": {
@@ -1195,18 +1190,8 @@
     "semantic_hash": ""
   },
   "docs/RETEST_PUBLICATION_2026-12-16.md": {
-    "mtime": 1797479556.688446,
-    "ast_hash": "72ecd7c14518a843e75d325ae044e13f",
-    "semantic_hash": ""
-  },
-  "docs/retest-preview-2026-12-16/report-desktop.jpg": {
-    "mtime": 1797479473.917842,
-    "ast_hash": "034498811a030ce2b319bab8780d9072",
-    "semantic_hash": ""
-  },
-  "docs/retest-preview-2026-12-16/report-mobile.jpg": {
-    "mtime": 1797479484.6635954,
-    "ast_hash": "313cea722197eea66ffa7fccd5c425fc",
+    "mtime": 1797479713.927649,
+    "ast_hash": "fc92f316002d3598624c41ed38306de9",
     "semantic_hash": ""
   }
 }
