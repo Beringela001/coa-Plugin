@@ -332,7 +332,7 @@ class PepSelect_COA_Archive_Frontend_Redirects_Test extends WP_UnitTestCase {
 		$router = $this->fresh_router();
 		$router->resolve();
 		$loader = new PepSelect\COAArchive\Frontend_Template_Loader( $router );
-		$this->assertSame( 'PS-31 10 COAs & Batch History | ' . get_bloginfo( 'name' ), $loader->filter_title( '' ) );
+		$this->assertSame( 'PS-31 10mg COAs & Batch History | ' . get_bloginfo( 'name' ), $loader->filter_title( '' ) );
 		$graph = $loader->filter_schema_graph( array() );
 		$this->assertSame( 'PS-31 10', $graph[1]['itemListElement'][2]['name'] );
 
@@ -485,7 +485,7 @@ class PepSelect_COA_Archive_Frontend_Redirects_Test extends WP_UnitTestCase {
 			$router = $this->fresh_router();
 			$router->resolve();
 			$loader = new PepSelect\COAArchive\Frontend_Template_Loader( $router );
-			$expected = $display . ' COAs & Batch History | ' . get_bloginfo( 'name' );
+			$expected = $display . 'mg COAs & Batch History | ' . get_bloginfo( 'name' );
 			$title = $loader->filter_title( 'Theme title' );
 			$this->assertSame( $expected, $title, $slug );
 			$this->assertSame( $expected, $loader->filter_title( 'Theme title' ), $slug );
@@ -497,8 +497,8 @@ class PepSelect_COA_Archive_Frontend_Redirects_Test extends WP_UnitTestCase {
 			$titles[ $slug ] = $title;
 		}
 		$this->assertNotSame( $titles['3g-rt-20'], $titles['3g-rt-30'] );
-		$this->assertSame( '3G-RT 20 COAs & Batch History | ' . get_bloginfo( 'name' ), $titles['3g-rt-20'] );
-		$this->assertSame( '3G-RT 30 COAs & Batch History | ' . get_bloginfo( 'name' ), $titles['3g-rt-30'] );
+		$this->assertSame( '3G-RT 20mg COAs & Batch History | ' . get_bloginfo( 'name' ), $titles['3g-rt-20'] );
+		$this->assertSame( '3G-RT 30mg COAs & Batch History | ' . get_bloginfo( 'name' ), $titles['3g-rt-30'] );
 		$this->assertSame( '20', get_post_meta( 885, 'strength_value', true ) );
 		$this->assertSame( '3G-RT 20', get_post_meta( 885, 'display_name', true ) );
 		$this->assertSame( '3G-RT', get_post_meta( 885, 'compound_name', true ) );

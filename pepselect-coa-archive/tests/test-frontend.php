@@ -116,8 +116,8 @@ class PepSelect_COA_Archive_Frontend_Test extends WP_UnitTestCase {
 		set_query_var( 'ps_coa_view', 'archive' );
 		$router = $this->router(); $router->resolve();
 		$loader = new PepSelect\COAArchive\Frontend_Template_Loader( $router );
-		$this->assertSame( 'Peptide COA Archive: Search by Compound & Batch | ' . get_bloginfo( 'name' ), $loader->filter_title( 'Pep Select' ) );
-		$this->assertStringContainsString( 'Certificates of Analysis', $loader->filter_description( '' ) );
+		$this->assertSame( 'Peptide COA Library and Lab Test Results by Batch | ' . get_bloginfo( 'name' ), $loader->filter_title( 'Pep Select' ) );
+		$this->assertSame( 'Look up third-party lab test results (COAs) for every Pep Select batch. Search by compound name or the batch code on your vial, and see purity and test dates.', $loader->filter_description( '' ) );
 		$graph = $loader->filter_schema_graph( array() );
 		$this->assertSame( 'CollectionPage', $graph[0]['@type'] );
 		$this->assertSame( home_url( '/testing/' ), $graph[0]['url'] );
