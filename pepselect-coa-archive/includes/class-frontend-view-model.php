@@ -358,6 +358,7 @@ final class Frontend_View_Model {
 		$model['report_notes'] = $complete ? (string) get_post_meta( $test->ID, 'report_notes', true ) : '';
 		$model['pdf_attachment_id'] = $complete ? absint( get_post_meta( $test->ID, 'coa_pdf_id', true ) ) : 0;
 		$model['pdf_url'] = $complete ? $this->pdf_url( $model['pdf_attachment_id'] ) : '';
+		$model['earlier_documents'] = $complete && 'publish' === $test->post_status ? $this->earlier_documents( $test->ID ) : array();
 		$model['page_images'] = $complete ? $this->gallery( get_post_meta( $test->ID, 'coa_page_images', true ), $compound->post_title, 'certificate page' ) : array();
 		$model['batch_identity_photos'] = $complete ? $this->gallery( get_post_meta( $test->ID, 'batch_identity_photos', true ), $compound->post_title, 'batch identity photo' ) : array();
 		$model['result_rows'] = $results ? $this->result_rows( $test, $model ) : array();
@@ -561,6 +562,31 @@ final class Frontend_View_Model {
 		if ( 'not-tested' === ( $status['value'] ?? '' ) ) { return; }
 		if ( '' === trim( (string) $method ) && '' === trim( (string) $specification ) && '' === trim( (string) $result ) && empty( $status['value'] ) ) { return; }
 		$rows[] = array( 'key' => $key, 'label' => $label, 'short_label' => $short_label ?: $label, 'method' => trim( (string) $method ), 'specification' => trim( (string) $specification ), 'result' => trim( (string) $result ), 'status' => $status );
+	}
+
+	/** Only expose public document links from the committed publication history. */
+	private function earlier_documents( $id ) {
+		$state = Published_Reports::state( $id );
+		if ( empty( $state['reports'][ $state['latest_report_id'] ] ) ) { return array(); }
+		$links = array();
+		foreach ( array_reverse( $state['reports'], true ) as $key => $report ) {
+			if ( (string) $key === (string) $state['latest_report_id'] ) { continue; }
+			$fields = $report['fields'];
+			$url = $this->pdf_url( absint( $fields['coa_pdf_id'] ?? 0 ) );
+			if ( ! $url ) { $url = $this->http_url( $fields['lab_report_url'] ?? '' ); }
+			$date = $this->date_label( $fields['test_date'] ?? '' );
+			$label = $date ?: ( $fields['coa_number'] ?? '' );
+			if ( $url ) {
+				$links[] = array( 'url' => $url, 'label' => $label );
+				continue;
+			}
+			foreach ( (array) ( $fields['coa_page_images'] ?? array() ) as $index => $image ) {
+				if ( 'inherit' !== get_post_field( 'post_status', $image ) ) { continue; }
+				$image_url = wp_get_attachment_image_url( $image, 'full' );
+				if ( $image_url ) { $links[] = array( 'url' => $image_url, 'label' => trim( $label . ' · ' . ( $index + 1 ) ) ); }
+			}
+		}
+		return $links;
 	}
 
 	private function date_label( $value ) {

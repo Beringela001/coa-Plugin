@@ -4,7 +4,7 @@ Tags: certificate of analysis, laboratory testing, quality documentation
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 0.7.31
+Stable tag: 0.7.32
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -65,6 +65,9 @@ Private access/verification metadata and internal product relationship fields re
 5. Visit `/testing/` after publishing an eligible record.
 
 == Changelog ==
+
+= 0.7.32 =
+* Link earlier published COAs beside the latest report on the same batch page.
 
 = 0.7.31 =
 * Add explicit, authenticated testing-round publication on the existing batch URL, with immutable published history and idempotent retries.

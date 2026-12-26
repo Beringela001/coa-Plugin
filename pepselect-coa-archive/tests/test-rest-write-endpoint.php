@@ -327,7 +327,8 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 		$this->assertSame( $url, $ps_context['canonical'] );
 		ob_start(); include PEPSELECT_COA_ARCHIVE_DIR . 'templates/single-coa-report.php'; $html = ob_get_clean();
 		$this->assertStringNotContainsString( 'Previous published reports', $html );
-		$this->assertStringNotContainsString( esc_url( wp_get_attachment_url( $old_pdf ) ), $html );
+		$this->assertStringContainsString( esc_url( wp_get_attachment_url( $old_pdf ) ), $html );
+		$this->assertSame( 1, substr_count( $html, 'data-coa-action="earlier-report"' ) );
 		$this->assertStringContainsString( esc_url( wp_get_attachment_url( $body['fields']['coa_pdf_id'] ) ), $html );
 		$this->assertStringNotContainsString( '98.5%', $html );
 		$this->assertStringContainsString( '99.8%', $html );
@@ -405,6 +406,8 @@ class PepSelect_COA_Archive_REST_Write_Endpoint_Test extends WP_UnitTestCase {
 			$response = $this->dispatch( 'POST', '/pepselect-coa/v1/coa-test/' . $id . '/reports', $body );
 			$this->assertSame( 200, $response->get_status(), $this->explain( $response ) );
 			$this->assertCount( 1, $response->get_data()['reports'] );
+			$vm = new PepSelect\COAArchive\Frontend_View_Model();
+			$this->assertSame( array(), $vm->report( get_post( $id ), get_post( $compound ) )['earlier_documents'] );
 			$this->assertStringNotContainsString( 'UNPUBLISHED ORIGINAL', wp_json_encode( $response->get_data() ) );
 			$this->assertSame( 'publish', get_post_status( $id ) );
 			$this->assertSame( 'complete', PepSelect\COAArchive\COA_Workflow::stage( $id ) );
