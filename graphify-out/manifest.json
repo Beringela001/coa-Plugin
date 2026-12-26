@@ -210,8 +210,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-frontend-view-model.php": {
-    "mtime": 1797478288.1237717,
-    "ast_hash": "49f1db8a1b4563fd99239ab773cc9000",
+    "mtime": 1798308646.702242,
+    "ast_hash": "a248a505edb778ac838cdc34273554de",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-frontend-visibility.php": {
@@ -290,8 +290,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/pepselect-coa-archive.php": {
-    "mtime": 1797479033.0478046,
-    "ast_hash": "f96fa8488bb9c433a8c8c40e635cecef",
+    "mtime": 1798308654.0883293,
+    "ast_hash": "c4d759fa66db5725c6ce88c883f1c32e",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/admin/dashboard-workflow.php": {
@@ -425,8 +425,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/partials/laboratory-report-panel.php": {
-    "mtime": 1797478288.1427274,
-    "ast_hash": "7bd37a473d3ad56d6e98c8db99087bb5",
+    "mtime": 1798308647.008257,
+    "ast_hash": "e3fb122f3ef67a551d1ece97053e6764",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/partials/latest-report-card.php": {
@@ -705,8 +705,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/test-rest-write-endpoint.php": {
-    "mtime": 1797479882.4832232,
-    "ast_hash": "a7b3b9cc046f27a803de8fba73f99712",
+    "mtime": 1798308653.7938087,
+    "ast_hash": "d8500864bfec7c94322d95b9571247f0",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/test-seo-guide-callout.js": {
@@ -770,8 +770,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/readme.txt": {
-    "mtime": 1797479556.6879423,
-    "ast_hash": "d85ec5a6eefdd0033be9648d82f56c98",
+    "mtime": 1798308654.0893304,
+    "ast_hash": "9ad3e6957ff059f6d4ed1664e522dfed",
     "semantic_hash": ""
   },
   "docs/coa-redesign/current-vial.png": {
@@ -1190,8 +1190,8 @@
     "semantic_hash": ""
   },
   "docs/RETEST_PUBLICATION_2026-12-16.md": {
-    "mtime": 1797479713.927649,
-    "ast_hash": "fc92f316002d3598624c41ed38306de9",
+    "mtime": 1797483490.633653,
+    "ast_hash": "2ca2fbee37c2981d913270bdfdd5f794",
     "semantic_hash": ""
   }
 }
