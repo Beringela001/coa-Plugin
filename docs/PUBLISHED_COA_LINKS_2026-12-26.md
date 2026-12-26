@@ -1,0 +1,12 @@
+# Published COA links · December 26, 2026
+
+Live version 0.7.33 runs the report change from 02a65d5 combined with the site's separate December 26 archive changes in af77ce2. The approved workflow keeps the canonical batch URL and the existing report layout. The current PDF remains primary. Earlier completed public snapshots appear as dated links in the same action group. A private round or an unpublished placeholder contributes no link. The authenticated history API stays private.
+
+## Deployment evidence
+
+- The staging checkpoint was taken before the changes and again before combining the site's SEO, saved-heading migration and clickable vial-photo changes. The first staging package used a version already installed separately on Live. Do not use the earlier 0.7.32 test package.
+- The version 0.7.33 staging test published two synthetic batches, each twice with the same request ID. The pending example had one report and one PDF. The previously published example had two reports and one dated earlier link. Both rendered from WordPress and the links fit at 390 and 1280 pixels. All marked test posts and attachments were removed. No customer email or real publication was used.
+- Run 48 at cc92f2f passed the focused tests on both PHP versions (7 tests, 81 assertions). The full suites had 366 tests and 2,356 assertions each, with the same three pre-existing carousel wording and design-preview failures and five skips. The SEO assertions reflect the live 0.7.32 titles while retaining display name and breadcrumb checks.
+- Live was updated through MyKinsta Files. Local recovery copies of the four original live files were saved in the private release folder under live-files-before-033. All five additional archived SEO and vial-link files were retained in place. The four updated files were downloaded again and matched staging byte for byte. No database restore, staging database push or backup deletion occurred.
+- Live WordPress showed the active version 0.7.33. The anonymous archive returned 200 with its lab-test search title and 21 clickable compound images. The Tesamorelin TS1026330UP QR page returned 200 and linked its original Freedom PDF (200, PDF signature). The authenticated reports endpoint returned 401 to anonymous requests. No live batch was changed to manufacture a second public report.
+- For a code rollback, restore only the saved panel, view model, readme and plugin entrypoint in that order. Leave all published metadata, orders, uploaded evidence and inventory intact.

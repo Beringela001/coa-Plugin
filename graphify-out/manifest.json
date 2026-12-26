@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-design-settings.php": {
-    "mtime": 1797478288.1096728,
-    "ast_hash": "b9a4f7796d6c826b1628a56c6f163c95",
+    "mtime": 1798309663.0305097,
+    "ast_hash": "038c4f8af4bb512b0fa9a59e1123a355",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-frontend-query.php": {
@@ -205,8 +205,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-frontend-template-loader.php": {
-    "mtime": 1797478288.1111846,
-    "ast_hash": "a8c615325ffb9c02ac9f68cdf4194911",
+    "mtime": 1798309662.9660542,
+    "ast_hash": "e0742a64f2ad97d0a7ae275a22cb0c0e",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-frontend-view-model.php": {
@@ -280,8 +280,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/class-upgrade.php": {
-    "mtime": 1797478288.1300886,
-    "ast_hash": "e830f3a2797d5fa560a839399fd9b49c",
+    "mtime": 1798309663.0865693,
+    "ast_hash": "26959e8733c462be43f991d435952028",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/includes/helpers.php": {
@@ -290,8 +290,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/pepselect-coa-archive.php": {
-    "mtime": 1798308654.0883293,
-    "ast_hash": "c4d759fa66db5725c6ce88c883f1c32e",
+    "mtime": 1798309662.9128187,
+    "ast_hash": "166a8dfecb2500044bdcb26ac7841561",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/admin/dashboard-workflow.php": {
@@ -350,8 +350,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/partials/compound-card.php": {
-    "mtime": 1797478288.137051,
-    "ast_hash": "b56fbda8f7e24b1ead6be1742ff2d7eb",
+    "mtime": 1798309663.134943,
+    "ast_hash": "ca151af4aa96427060e8398b75b8e803",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/templates/partials/full-qc-results-table.php": {
@@ -690,8 +690,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/test-frontend.php": {
-    "mtime": 1797478288.1726868,
-    "ast_hash": "314f995f39076ea830549aa0938705b8",
+    "mtime": 1798309803.9818099,
+    "ast_hash": "5615df023d2d9249f7f63c18c9a9cbf0",
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/test-plugin-foundation.php": {
@@ -770,8 +770,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/readme.txt": {
-    "mtime": 1798308654.0893304,
-    "ast_hash": "9ad3e6957ff059f6d4ed1664e522dfed",
+    "mtime": 1798309662.911819,
+    "ast_hash": "f2867cce718846702352a467cd066425",
     "semantic_hash": ""
   },
   "docs/coa-redesign/current-vial.png": {
@@ -1155,8 +1155,8 @@
     "semantic_hash": ""
   },
   "pepselect-coa-archive/tests/test-frontend-redirects.php": {
-    "mtime": 1797478288.1716864,
-    "ast_hash": "9a042e820ff2e5bfa53cbc864298e739",
+    "mtime": 1798309803.6829078,
+    "ast_hash": "ffcb09e85d5b32837d6c21632e8534eb",
     "semantic_hash": ""
   },
   "docs/COA_PRODUCT_IMAGES_2026-09-25.md": {

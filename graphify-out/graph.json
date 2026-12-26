@@ -1542,7 +1542,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin",
-      "community": 34,
+      "community": 65,
       "norm_label": "class-coa-test-admin.php"
     },
     {
@@ -1552,7 +1552,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin",
-      "community": 34,
+      "community": 65,
       "norm_label": "coa_test_admin"
     },
     {
@@ -1562,7 +1562,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_register_hooks",
-      "community": 34,
+      "community": 65,
       "norm_label": ".register_hooks()"
     },
     {
@@ -1572,7 +1572,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_enqueue_assets",
-      "community": 34,
+      "community": 65,
       "norm_label": ".enqueue_assets()"
     },
     {
@@ -1582,7 +1582,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_columns",
-      "community": 34,
+      "community": 65,
       "norm_label": ".columns()"
     },
     {
@@ -1592,7 +1592,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_render_column",
-      "community": 20,
+      "community": 65,
       "norm_label": ".render_column()"
     },
     {
@@ -1602,7 +1602,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_sortable_columns",
-      "community": 34,
+      "community": 65,
       "norm_label": ".sortable_columns()"
     },
     {
@@ -1612,7 +1612,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_render_filters",
-      "community": 20,
+      "community": 65,
       "norm_label": ".render_filters()"
     },
     {
@@ -1622,7 +1622,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_apply_query_controls",
-      "community": 34,
+      "community": 65,
       "norm_label": ".apply_query_controls()"
     },
     {
@@ -1632,7 +1632,7 @@
       "source_location": "L113",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_apply_sort_clauses",
-      "community": 34,
+      "community": 9,
       "norm_label": ".apply_sort_clauses()"
     },
     {
@@ -1642,7 +1642,7 @@
       "source_location": "L132",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_prime_compound_cache",
-      "community": 34,
+      "community": 65,
       "norm_label": ".prime_compound_cache()"
     },
     {
@@ -1652,7 +1652,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_timing_ids",
-      "community": 34,
+      "community": 65,
       "norm_label": ".timing_ids()"
     },
     {
@@ -1672,7 +1672,7 @@
       "source_location": "L172",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_choice_filter",
-      "community": 20,
+      "community": 65,
       "norm_label": ".choice_filter()"
     },
     {
@@ -1682,7 +1682,7 @@
       "source_location": "L174",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_status_indicator",
-      "community": 20,
+      "community": 65,
       "norm_label": ".status_indicator()"
     },
     {
@@ -1692,7 +1692,7 @@
       "source_location": "L184",
       "_origin": "ast",
       "id": "includes_class_coa_test_admin_coa_test_admin_request",
-      "community": 20,
+      "community": 65,
       "norm_label": ".request()"
     },
     {
@@ -1702,7 +1702,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields",
-      "community": 65,
+      "community": 7,
       "norm_label": "class-coa-test-fields.php"
     },
     {
@@ -1712,7 +1712,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields",
-      "community": 65,
+      "community": 7,
       "norm_label": "coa_test_fields"
     },
     {
@@ -1732,7 +1732,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_register",
-      "community": 65,
+      "community": 7,
       "norm_label": ".register()"
     },
     {
@@ -1742,7 +1742,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_register_rest_meta",
-      "community": 65,
+      "community": 7,
       "norm_label": ".register_rest_meta()"
     },
     {
@@ -1752,7 +1752,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_authorize_meta_edit",
-      "community": 65,
+      "community": 7,
       "norm_label": ".authorize_meta_edit()"
     },
     {
@@ -1762,7 +1762,7 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_fields",
-      "community": 65,
+      "community": 7,
       "norm_label": ".fields()"
     },
     {
@@ -1772,7 +1772,7 @@
       "source_location": "L161",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_labs",
-      "community": 65,
+      "community": 7,
       "norm_label": ".labs()"
     },
     {
@@ -1782,7 +1782,7 @@
       "source_location": "L163",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_statuses",
-      "community": 65,
+      "community": 7,
       "norm_label": ".statuses()"
     },
     {
@@ -1792,7 +1792,7 @@
       "source_location": "L165",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_accepted_statuses",
-      "community": 65,
+      "community": 7,
       "norm_label": ".accepted_statuses()"
     },
     {
@@ -1802,7 +1802,7 @@
       "source_location": "L167",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_vial_colors",
-      "community": 65,
+      "community": 7,
       "norm_label": ".vial_colors()"
     },
     {
@@ -1812,7 +1812,7 @@
       "source_location": "L169",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_result_choices",
-      "community": 65,
+      "community": 7,
       "norm_label": ".result_choices()"
     },
     {
@@ -1822,7 +1822,7 @@
       "source_location": "L171",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_fentanyl_choices",
-      "community": 65,
+      "community": 7,
       "norm_label": ".fentanyl_choices()"
     },
     {
@@ -1832,7 +1832,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_f",
-      "community": 65,
+      "community": 7,
       "norm_label": ".f()"
     },
     {
@@ -1842,7 +1842,7 @@
       "source_location": "L175",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_tab",
-      "community": 65,
+      "community": 7,
       "norm_label": ".tab()"
     },
     {
@@ -1852,7 +1852,7 @@
       "source_location": "L177",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_number",
-      "community": 65,
+      "community": 7,
       "norm_label": ".number()"
     },
     {
@@ -1862,7 +1862,7 @@
       "source_location": "L179",
       "_origin": "ast",
       "id": "includes_class_coa_test_fields_coa_test_fields_result",
-      "community": 65,
+      "community": 7,
       "norm_label": ".result()"
     },
     {
@@ -2273,7 +2273,7 @@
       "source_location": "L195",
       "_origin": "ast",
       "id": "includes_class_coa_test_repository_coa_test_repository_compare_product_carousel",
-      "community": 22,
+      "community": 9,
       "norm_label": ".compare_product_carousel()"
     },
     {
@@ -2353,7 +2353,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "includes_class_coa_test_service_coa_test_service_render_future_date_notice",
-      "community": 20,
+      "community": 172,
       "norm_label": ".render_future_date_notice()"
     },
     {
@@ -2463,7 +2463,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_set_context",
-      "community": 7,
+      "community": 9,
       "norm_label": ".set_context()"
     },
     {
@@ -2503,7 +2503,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_sanitize",
-      "community": 7,
+      "community": 10,
       "norm_label": ".sanitize()"
     },
     {
@@ -2523,7 +2523,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_workflow_requirements",
-      "community": 9,
+      "community": 7,
       "norm_label": ".workflow_requirements()"
     },
     {
@@ -2533,7 +2533,7 @@
       "source_location": "L142",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_workflow_guidance",
-      "community": 9,
+      "community": 7,
       "norm_label": ".workflow_guidance()"
     },
     {
@@ -2663,7 +2663,7 @@
       "source_location": "L315",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_legacy_photo_exempt_ids",
-      "community": 172,
+      "community": 59,
       "norm_label": ".legacy_photo_exempt_ids()"
     },
     {
@@ -2753,7 +2753,7 @@
       "source_location": "L387",
       "_origin": "ast",
       "id": "includes_class_coa_test_validation_coa_test_validation_requirement_is_complete",
-      "community": 7,
+      "community": 172,
       "norm_label": ".requirement_is_complete()"
     },
     {
@@ -2903,7 +2903,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "includes_class_coa_workflow_requirements_coa_workflow_requirements_render",
-      "community": 65,
+      "community": 38,
       "norm_label": ".render()"
     },
     {
@@ -3013,7 +3013,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_compound_admin",
-      "community": 11,
+      "community": 20,
       "norm_label": "class-compound-admin.php"
     },
     {
@@ -3023,7 +3023,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin",
-      "community": 11,
+      "community": 20,
       "norm_label": "compound_admin"
     },
     {
@@ -3033,7 +3033,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin_register_hooks",
-      "community": 11,
+      "community": 20,
       "norm_label": ".register_hooks()"
     },
     {
@@ -3043,7 +3043,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin_columns",
-      "community": 11,
+      "community": 20,
       "norm_label": ".columns()"
     },
     {
@@ -3053,7 +3053,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin_render_column",
-      "community": 11,
+      "community": 20,
       "norm_label": ".render_column()"
     },
     {
@@ -3063,7 +3063,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin_sortable_columns",
-      "community": 11,
+      "community": 20,
       "norm_label": ".sortable_columns()"
     },
     {
@@ -3083,7 +3083,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin_apply_query_controls",
-      "community": 11,
+      "community": 9,
       "norm_label": ".apply_query_controls()"
     },
     {
@@ -3113,7 +3113,7 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "includes_class_compound_admin_compound_admin_add_boolean_filter",
-      "community": 11,
+      "community": 9,
       "norm_label": ".add_boolean_filter()"
     },
     {
@@ -3564,7 +3564,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow",
-      "community": 65,
+      "community": 34,
       "norm_label": "class-dashboard-workflow.php"
     },
     {
@@ -3574,7 +3574,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow",
-      "community": 65,
+      "community": 34,
       "norm_label": "dashboard_workflow"
     },
     {
@@ -3584,7 +3584,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_register_hooks",
-      "community": 65,
+      "community": 34,
       "norm_label": ".register_hooks()"
     },
     {
@@ -3594,7 +3594,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_register_widget",
-      "community": 65,
+      "community": 34,
       "norm_label": ".register_widget()"
     },
     {
@@ -3604,7 +3604,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_enqueue_assets",
-      "community": 65,
+      "community": 34,
       "norm_label": ".enqueue_assets()"
     },
     {
@@ -3614,7 +3614,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_render",
-      "community": 65,
+      "community": 38,
       "norm_label": ".render()"
     },
     {
@@ -3624,7 +3624,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_build_view_model",
-      "community": 65,
+      "community": 34,
       "norm_label": ".build_view_model()"
     },
     {
@@ -3635,7 +3635,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-dashboard-workflow.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_dashboard_workflow_php_datetimeimmutable",
-      "community": 65,
+      "community": 34,
       "norm_label": "datetimeimmutable"
     },
     {
@@ -3645,7 +3645,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_active_rows",
-      "community": 65,
+      "community": 34,
       "norm_label": ".active_rows()"
     },
     {
@@ -3655,7 +3655,7 @@
       "source_location": "L122",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_compare_rows",
-      "community": 65,
+      "community": 34,
       "norm_label": ".compare_rows()"
     },
     {
@@ -3665,7 +3665,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_compound_name",
-      "community": 172,
+      "community": 34,
       "norm_label": ".compound_name()"
     },
     {
@@ -3675,7 +3675,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "includes_class_dashboard_workflow_dashboard_workflow_actions",
-      "community": 65,
+      "community": 34,
       "norm_label": ".actions()"
     },
     {
@@ -3955,7 +3955,7 @@
       "source_location": "L83",
       "_origin": "ast",
       "id": "includes_class_design_editor_design_editor_preview",
-      "community": 27,
+      "community": 172,
       "norm_label": ".preview()"
     },
     {
@@ -4175,7 +4175,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_frontend_query",
-      "community": 14,
+      "community": 11,
       "norm_label": "class-frontend-query.php"
     },
     {
@@ -4185,7 +4185,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query",
-      "community": 14,
+      "community": 11,
       "norm_label": "frontend_query"
     },
     {
@@ -4195,7 +4195,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_view",
-      "community": 14,
+      "community": 11,
       "norm_label": ".view()"
     },
     {
@@ -4205,7 +4205,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_compound_slug",
-      "community": 14,
+      "community": 59,
       "norm_label": ".compound_slug()"
     },
     {
@@ -4215,7 +4215,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_batch_slug",
-      "community": 14,
+      "community": 59,
       "norm_label": ".batch_slug()"
     },
     {
@@ -4225,7 +4225,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_page",
-      "community": 14,
+      "community": 11,
       "norm_label": ".page()"
     },
     {
@@ -4235,7 +4235,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_search",
-      "community": 14,
+      "community": 11,
       "norm_label": ".search()"
     },
     {
@@ -4245,7 +4245,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "includes_class_frontend_query_frontend_query_normalize_search",
-      "community": 32,
+      "community": 11,
       "norm_label": ".normalize_search()"
     },
     {
@@ -4255,7 +4255,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects",
-      "community": 14,
+      "community": 59,
       "norm_label": "class-frontend-redirects.php"
     },
     {
@@ -4265,7 +4265,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects",
-      "community": 14,
+      "community": 59,
       "norm_label": "frontend_redirects"
     },
     {
@@ -4275,7 +4275,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_construct",
-      "community": 14,
+      "community": 11,
       "norm_label": ".__construct()"
     },
     {
@@ -4286,7 +4286,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-frontend-redirects.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_frontend_redirects_php_coa_test_repository",
-      "community": 14,
+      "community": 11,
       "norm_label": "coa_test_repository"
     },
     {
@@ -4297,7 +4297,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-frontend-redirects.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_frontend_redirects_php_frontend_view_model",
-      "community": 14,
+      "community": 11,
       "norm_label": "frontend_view_model"
     },
     {
@@ -4307,7 +4307,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_register_hooks",
-      "community": 14,
+      "community": 59,
       "norm_label": ".register_hooks()"
     },
     {
@@ -4317,7 +4317,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_approved_rename_ids",
-      "community": 14,
+      "community": 59,
       "norm_label": ".approved_rename_ids()"
     },
     {
@@ -4327,7 +4327,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_explicit_aliases",
-      "community": 14,
+      "community": 59,
       "norm_label": ".explicit_aliases()"
     },
     {
@@ -4337,7 +4337,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_record_former_slug",
-      "community": 14,
+      "community": 59,
       "norm_label": ".record_former_slug()"
     },
     {
@@ -4347,7 +4347,7 @@
       "source_location": "L148",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_maybe_redirect",
-      "community": 14,
+      "community": 59,
       "norm_label": ".maybe_redirect()"
     },
     {
@@ -4357,7 +4357,7 @@
       "source_location": "L172",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_redirect_target",
-      "community": 14,
+      "community": 59,
       "norm_label": ".redirect_target()"
     },
     {
@@ -4367,7 +4367,7 @@
       "source_location": "L223",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_progress_transition_target",
-      "community": 14,
+      "community": 59,
       "norm_label": ".progress_transition_target()"
     },
     {
@@ -4377,7 +4377,7 @@
       "source_location": "L257",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_historical_compound",
-      "community": 14,
+      "community": 59,
       "norm_label": ".historical_compound()"
     },
     {
@@ -4387,7 +4387,7 @@
       "source_location": "L317",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_resolves",
-      "community": 14,
+      "community": 59,
       "norm_label": ".resolves()"
     },
     {
@@ -4397,7 +4397,7 @@
       "source_location": "L331",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_path_url",
-      "community": 14,
+      "community": 59,
       "norm_label": ".path_url()"
     },
     {
@@ -4407,7 +4407,7 @@
       "source_location": "L347",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_same_path",
-      "community": 14,
+      "community": 59,
       "norm_label": ".same_path()"
     },
     {
@@ -4417,7 +4417,7 @@
       "source_location": "L359",
       "_origin": "ast",
       "id": "includes_class_frontend_redirects_frontend_redirects_append_query",
-      "community": 14,
+      "community": 59,
       "norm_label": ".append_query()"
     },
     {
@@ -4447,7 +4447,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "includes_class_frontend_router_frontend_router_construct",
-      "community": 52,
+      "community": 11,
       "norm_label": ".__construct()"
     },
     {
@@ -4458,7 +4458,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-frontend-router.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_frontend_router_php_coa_test_repository",
-      "community": 52,
+      "community": 11,
       "norm_label": "coa_test_repository"
     },
     {
@@ -4469,7 +4469,7 @@
       "origin_file": "C:\\Users\\paulo\\.codex\\worktrees\\coa-retesting-20261216\\coa-Plugin\\pepselect-coa-archive\\includes\\class-frontend-router.php",
       "_origin": "ast",
       "id": "pepselect_coa_archive_includes_class_frontend_router_php_frontend_view_model",
-      "community": 52,
+      "community": 11,
       "norm_label": "frontend_view_model"
     },
     {
@@ -4499,7 +4499,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "includes_class_frontend_router_frontend_router_filter_post_type_link",
-      "community": 23,
+      "community": 172,
       "norm_label": ".filter_post_type_link()"
     },
     {
@@ -4873,10 +4873,20 @@
       "norm_label": ".add_dataset_variable()"
     },
     {
+      "label": ".history_title_name()",
+      "file_type": "code",
+      "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
+      "source_location": "L344",
+      "_origin": "ast",
+      "id": "includes_class_frontend_template_loader_frontend_template_loader_history_title_name",
+      "community": 4,
+      "norm_label": ".history_title_name()"
+    },
+    {
       "label": ".route_name()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
-      "source_location": "L335",
+      "source_location": "L356",
       "_origin": "ast",
       "id": "includes_class_frontend_template_loader_frontend_template_loader_route_name",
       "community": 4,
@@ -4886,7 +4896,7 @@
       "label": ".schema_date()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
-      "source_location": "L346",
+      "source_location": "L367",
       "_origin": "ast",
       "id": "includes_class_frontend_template_loader_frontend_template_loader_schema_date",
       "community": 4,
@@ -4896,7 +4906,7 @@
       "label": ".render()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
-      "source_location": "L353",
+      "source_location": "L374",
       "_origin": "ast",
       "id": "includes_class_frontend_template_loader_frontend_template_loader_render",
       "community": 4,
@@ -4906,7 +4916,7 @@
       "label": ".ensure_assets()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
-      "source_location": "L359",
+      "source_location": "L380",
       "_origin": "ast",
       "id": "includes_class_frontend_template_loader_frontend_template_loader_ensure_assets",
       "community": 4,
@@ -4916,7 +4926,7 @@
       "label": ".context_has_gallery()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
-      "source_location": "L368",
+      "source_location": "L389",
       "_origin": "ast",
       "id": "includes_class_frontend_template_loader_frontend_template_loader_context_has_gallery",
       "community": 4,
@@ -4926,7 +4936,7 @@
       "label": ".context_has_history_carousel()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
-      "source_location": "L372",
+      "source_location": "L393",
       "_origin": "ast",
       "id": "includes_class_frontend_template_loader_frontend_template_loader_context_has_history_carousel",
       "community": 4,
@@ -5089,7 +5099,7 @@
       "source_location": "L431",
       "_origin": "ast",
       "id": "includes_class_frontend_view_model_frontend_view_model_archive_url",
-      "community": 14,
+      "community": 10,
       "norm_label": ".archive_url()"
     },
     {
@@ -5399,7 +5409,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility",
-      "community": 35,
+      "community": 14,
       "norm_label": "class-frontend-visibility.php"
     },
     {
@@ -5409,7 +5419,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility",
-      "community": 35,
+      "community": 14,
       "norm_label": "frontend_visibility"
     },
     {
@@ -5419,7 +5429,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_compound_public",
-      "community": 35,
+      "community": 14,
       "norm_label": ".is_compound_public()"
     },
     {
@@ -5429,7 +5439,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_test_public",
-      "community": 35,
+      "community": 14,
       "norm_label": ".is_test_public()"
     },
     {
@@ -5439,7 +5449,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_approved",
-      "community": 35,
+      "community": 14,
       "norm_label": ".is_approved()"
     },
     {
@@ -5449,7 +5459,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_incoming",
-      "community": 35,
+      "community": 14,
       "norm_label": ".is_incoming()"
     },
     {
@@ -5459,7 +5469,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_is_failed",
-      "community": 35,
+      "community": 14,
       "norm_label": ".is_failed()"
     },
     {
@@ -5469,7 +5479,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "includes_class_frontend_visibility_frontend_visibility_truthy",
-      "community": 35,
+      "community": 14,
       "norm_label": ".truthy()"
     },
     {
@@ -5599,7 +5609,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "includes_class_post_types_post_types_render_conflict_notices",
-      "community": 66,
+      "community": 20,
       "norm_label": ".render_conflict_notices()"
     },
     {
@@ -5771,7 +5781,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel",
-      "community": 153,
+      "community": 38,
       "norm_label": "class-product-coa-carousel.php"
     },
     {
@@ -5781,7 +5791,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel",
-      "community": 153,
+      "community": 38,
       "norm_label": "product_coa_carousel"
     },
     {
@@ -5823,7 +5833,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel_register_hooks",
-      "community": 153,
+      "community": 38,
       "norm_label": ".register_hooks()"
     },
     {
@@ -5833,7 +5843,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel_shortcode",
-      "community": 153,
+      "community": 38,
       "norm_label": ".shortcode()"
     },
     {
@@ -5843,7 +5853,7 @@
       "source_location": "L89",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel_resolve_product_id",
-      "community": 153,
+      "community": 38,
       "norm_label": ".resolve_product_id()"
     },
     {
@@ -5853,7 +5863,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel_ensure_assets",
-      "community": 153,
+      "community": 38,
       "norm_label": ".ensure_assets()"
     },
     {
@@ -5863,7 +5873,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel_render",
-      "community": 153,
+      "community": 38,
       "norm_label": ".render()"
     },
     {
@@ -5873,7 +5883,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "includes_class_product_coa_carousel_product_coa_carousel_render_compact",
-      "community": 153,
+      "community": 38,
       "norm_label": ".render_compact()"
     },
     {
@@ -6083,7 +6093,7 @@
       "source_location": "L212",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_compound_options",
-      "community": 20,
+      "community": 172,
       "norm_label": ".compound_options()"
     },
     {
@@ -6133,7 +6143,7 @@
       "source_location": "L227",
       "_origin": "ast",
       "id": "includes_class_product_matching_admin_product_matching_admin_compound_public_url",
-      "community": 20,
+      "community": 14,
       "norm_label": ".compound_public_url()"
     },
     {
@@ -6613,7 +6623,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "includes_class_report_evidence",
-      "community": 23,
+      "community": 35,
       "norm_label": "class-report-evidence.php"
     },
     {
@@ -6623,7 +6633,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence",
-      "community": 23,
+      "community": 35,
       "norm_label": "report_evidence"
     },
     {
@@ -6633,7 +6643,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence_product_url",
-      "community": 23,
+      "community": 35,
       "norm_label": ".product_url()"
     },
     {
@@ -6643,7 +6653,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence_fentanyl",
-      "community": 23,
+      "community": 35,
       "norm_label": ".fentanyl()"
     },
     {
@@ -6653,7 +6663,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "includes_class_report_evidence_report_evidence_current_report",
-      "community": 23,
+      "community": 35,
       "norm_label": ".current_report()"
     },
     {
@@ -6683,7 +6693,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "includes_class_rest_write_endpoint_rest_write_endpoint_construct",
-      "community": 32,
+      "community": 28,
       "norm_label": ".__construct()"
     },
     {
@@ -6843,7 +6853,7 @@
       "source_location": "L354",
       "_origin": "ast",
       "id": "includes_class_rest_write_endpoint_rest_write_endpoint_persist",
-      "community": 28,
+      "community": 32,
       "norm_label": ".persist()"
     },
     {
@@ -6853,7 +6863,7 @@
       "source_location": "L412",
       "_origin": "ast",
       "id": "includes_class_rest_write_endpoint_rest_write_endpoint_derive_title",
-      "community": 28,
+      "community": 32,
       "norm_label": ".derive_title()"
     },
     {
@@ -6873,7 +6883,7 @@
       "source_location": "L451",
       "_origin": "ast",
       "id": "includes_class_rest_write_endpoint_rest_write_endpoint_drain_warnings",
-      "community": 28,
+      "community": 172,
       "norm_label": ".drain_warnings()"
     },
     {
@@ -7116,7 +7126,7 @@
       "source_location": "L138",
       "_origin": "ast",
       "id": "includes_class_seo_sitemaps_seo_sitemaps_add_archive_url",
-      "community": 14,
+      "community": 62,
       "norm_label": ".add_archive_url()"
     },
     {
@@ -7136,7 +7146,7 @@
       "source_location": "L196",
       "_origin": "ast",
       "id": "includes_class_seo_sitemaps_seo_sitemaps_archive_modified_time",
-      "community": 172,
+      "community": 62,
       "norm_label": ".archive_modified_time()"
     },
     {
@@ -7173,7 +7183,7 @@
       "label": ".refresh_coa_test_indexables()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
-      "source_location": "L30",
+      "source_location": "L31",
       "_origin": "ast",
       "id": "includes_class_upgrade_upgrade_refresh_coa_test_indexables",
       "community": 31,
@@ -7183,7 +7193,7 @@
       "label": ".mark_current()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
-      "source_location": "L49",
+      "source_location": "L50",
       "_origin": "ast",
       "id": "includes_class_upgrade_upgrade_mark_current",
       "community": 31,
@@ -7193,17 +7203,27 @@
       "label": ".migrate_legacy_retatrutide_slug()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
-      "source_location": "L52",
+      "source_location": "L53",
       "_origin": "ast",
       "id": "includes_class_upgrade_upgrade_migrate_legacy_retatrutide_slug",
       "community": 31,
       "norm_label": ".migrate_legacy_retatrutide_slug()"
     },
     {
+      "label": ".migrate_archive_seo_title()",
+      "file_type": "code",
+      "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
+      "source_location": "L76",
+      "_origin": "ast",
+      "id": "includes_class_upgrade_upgrade_migrate_archive_seo_title",
+      "community": 31,
+      "norm_label": ".migrate_archive_seo_title()"
+    },
+    {
       "label": ".migrate_archive_catalog_copy()",
       "file_type": "code",
       "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
-      "source_location": "L69",
+      "source_location": "L86",
       "_origin": "ast",
       "id": "includes_class_upgrade_upgrade_migrate_archive_catalog_copy",
       "community": 31,
@@ -7236,7 +7256,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "includes_helpers_pepselect_coa_template_path",
-      "community": 153,
+      "community": 38,
       "norm_label": "pepselect_coa_template_path()"
     },
     {
@@ -7726,7 +7746,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_coa_name_contract",
-      "community": 28,
+      "community": 59,
       "norm_label": "__()"
     },
     {
@@ -7736,7 +7756,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_coa_name_contract_post_types",
-      "community": 28,
+      "community": 59,
       "norm_label": "post_types"
     },
     {
@@ -7746,7 +7766,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_coa_name_contract_absint",
-      "community": 28,
+      "community": 59,
       "norm_label": "absint()"
     },
     {
@@ -7756,7 +7776,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_coa_name_contract_sanitize_text_field",
-      "community": 28,
+      "community": 59,
       "norm_label": "sanitize_text_field()"
     },
     {
@@ -7766,7 +7786,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "tests_coa_name_contract_add_filter",
-      "community": 28,
+      "community": 59,
       "norm_label": "add_filter()"
     },
     {
@@ -7776,7 +7796,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "tests_coa_name_contract_add_action",
-      "community": 28,
+      "community": 59,
       "norm_label": "add_action()"
     },
     {
@@ -7786,7 +7806,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "tests_coa_name_contract_apply_filters",
-      "community": 28,
+      "community": 59,
       "norm_label": "apply_filters()"
     },
     {
@@ -7796,7 +7816,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tests_coa_name_contract_get_post_meta",
-      "community": 28,
+      "community": 59,
       "norm_label": "get_post_meta()"
     },
     {
@@ -7816,7 +7836,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tests_coa_name_contract_get_the_title",
-      "community": 20,
+      "community": 172,
       "norm_label": "get_the_title()"
     },
     {
@@ -7886,7 +7906,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "tests_llms_txt_exclusion_contract_sanitize_title",
-      "community": 14,
+      "community": 59,
       "norm_label": "sanitize_title()"
     },
     {
@@ -7916,7 +7936,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "tests_llms_txt_exclusion_contract_get_post",
-      "community": 35,
+      "community": 14,
       "norm_label": "get_post()"
     },
     {
@@ -8056,7 +8076,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract",
-      "community": 7,
+      "community": 10,
       "norm_label": "report-logo-url-contract.php"
     },
     {
@@ -8066,7 +8086,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_sanitize_key",
-      "community": 7,
+      "community": 10,
       "norm_label": "sanitize_key()"
     },
     {
@@ -8076,7 +8096,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_wp_http_validate_url",
-      "community": 7,
+      "community": 10,
       "norm_label": "wp_http_validate_url()"
     },
     {
@@ -8086,7 +8106,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_esc_url_raw",
-      "community": 7,
+      "community": 10,
       "norm_label": "esc_url_raw()"
     },
     {
@@ -8106,7 +8126,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tests_report_logo_url_contract_check_logo",
-      "community": 7,
+      "community": 10,
       "norm_label": "check_logo()"
     },
     {
@@ -9566,7 +9586,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_03_valid_batch_vial_image_is_accepted",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_03_valid_batch_vial_image_is_accepted()"
     },
     {
@@ -9576,7 +9596,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_04_non_image_batch_vial_attachment_is_rejected",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_04_non_image_batch_vial_attachment_is_rejected()"
     },
     {
@@ -9586,7 +9606,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_05_batch_vial_photo_is_optional_during_vendor_vetting",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_05_batch_vial_photo_is_optional_during_vendor_vetting()"
     },
     {
@@ -9596,7 +9616,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_06_batch_vial_photo_is_optional_while_waiting_on_vendor",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_06_batch_vial_photo_is_optional_while_waiting_on_vendor()"
     },
     {
@@ -9606,7 +9626,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_07_batch_vial_photo_is_optional_when_submitted_to_lab",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_07_batch_vial_photo_is_optional_when_submitted_to_lab()"
     },
     {
@@ -9616,7 +9636,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_08_missing_photo_does_not_lock_verification_corrections",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_08_missing_photo_does_not_lock_verification_corrections()"
     },
     {
@@ -9626,7 +9646,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_09_missing_photo_does_not_lock_complete_report_corrections",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_09_missing_photo_does_not_lock_complete_report_corrections()"
     },
     {
@@ -9636,7 +9656,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_10_legacy_complete_report_remains_public_and_correctable",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_10_legacy_complete_report_remains_public_and_correctable()"
     },
     {
@@ -9656,7 +9676,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_12_batch_vial_photo_is_first_public_fallback",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_12_batch_vial_photo_is_first_public_fallback()"
     },
     {
@@ -9666,7 +9686,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_13_featured_image_is_second_public_fallback",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_13_featured_image_is_second_public_fallback()"
     },
     {
@@ -9676,7 +9696,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_14_compound_image_is_third_public_fallback",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_14_compound_image_is_third_public_fallback()"
     },
     {
@@ -9686,7 +9706,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_15_local_placeholder_is_final_public_fallback",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_15_local_placeholder_is_final_public_fallback()"
     },
     {
@@ -9796,7 +9816,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_26_missing_fentanyl_never_appears_as_pass",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_26_missing_fentanyl_never_appears_as_pass()"
     },
     {
@@ -9806,7 +9826,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_27_saved_fentanyl_data_renders_truthfully",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_27_saved_fentanyl_data_renders_truthfully()"
     },
     {
@@ -9816,7 +9836,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_28_full_qc_table_omits_empty_rows",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_28_full_qc_table_omits_empty_rows()"
     },
     {
@@ -9826,7 +9846,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_29_certificate_page_order_is_preserved",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_29_certificate_page_order_is_preserved()"
     },
     {
@@ -9866,7 +9886,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_33_incoming_reports_do_not_show_fake_metrics",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_33_incoming_reports_do_not_show_fake_metrics()"
     },
     {
@@ -9966,7 +9986,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_imported_fentanyl_evidence_reaches_public_report",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_imported_fentanyl_evidence_reaches_public_report()"
     },
     {
@@ -9976,7 +9996,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_not_tested_categories_are_omitted_even_with_stale_values",
-      "community": 35,
+      "community": 3,
       "norm_label": ".test_not_tested_categories_are_omitted_even_with_stale_values()"
     },
     {
@@ -9986,7 +10006,7 @@
       "source_location": "L89",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_validate",
-      "community": 56,
+      "community": 3,
       "norm_label": ".validate()"
     },
     {
@@ -9996,7 +10016,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_stage",
-      "community": 56,
+      "community": 3,
       "norm_label": ".stage()"
     },
     {
@@ -10006,7 +10026,7 @@
       "source_location": "L91",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_attachment",
-      "community": 56,
+      "community": 3,
       "norm_label": ".attachment()"
     },
     {
@@ -10016,7 +10036,7 @@
       "source_location": "L92",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_compound",
-      "community": 35,
+      "community": 3,
       "norm_label": ".compound()"
     },
     {
@@ -10026,7 +10046,7 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_test_record",
-      "community": 56,
+      "community": 3,
       "norm_label": ".test_record()"
     },
     {
@@ -10036,7 +10056,7 @@
       "source_location": "L94",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_fallback_fixture",
-      "community": 35,
+      "community": 3,
       "norm_label": ".fallback_fixture()"
     },
     {
@@ -10046,7 +10066,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "tests_test_coa_4e_pepselect_coa_archive_coa_4e_test_summary",
-      "community": 35,
+      "community": 3,
       "norm_label": ".summary()"
     },
     {
@@ -10106,7 +10126,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_test_coa_4f",
-      "community": 45,
+      "community": 14,
       "norm_label": "test-coa-4f.php"
     },
     {
@@ -10116,7 +10136,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test",
-      "community": 45,
+      "community": 14,
       "norm_label": "pepselect_coa_archive_coa_4f_test"
     },
     {
@@ -10126,7 +10146,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_set_up",
-      "community": 45,
+      "community": 14,
       "norm_label": ".set_up()"
     },
     {
@@ -10136,7 +10156,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_history_hero_uses_compound_image_and_keeps_batch_photo_on_report",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_history_hero_uses_compound_image_and_keeps_batch_photo_on_report()"
     },
     {
@@ -10146,7 +10166,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_incoming_image_is_scoped_and_missing_image_uses_local_placeholder",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_incoming_image_is_scoped_and_missing_image_uses_local_placeholder()"
     },
     {
@@ -10156,7 +10176,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_latest_history_report_has_fixed_truthful_seven_category_model",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_latest_history_report_has_fixed_truthful_seven_category_model()"
     },
     {
@@ -10166,7 +10186,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_previous_carousel_is_sorted_capped_and_non_destructive",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_previous_carousel_is_sorted_capped_and_non_destructive()"
     },
     {
@@ -10176,7 +10196,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_history_templates_include_all_sections_empty_states_and_accessible_carousel",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_history_templates_include_all_sections_empty_states_and_accessible_carousel()"
     },
     {
@@ -10186,7 +10206,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_coa_4f_1_carousel_polish_preserves_controls_behavior_and_card_structure",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_coa_4f_1_carousel_polish_preserves_controls_behavior_and_card_structure()"
     },
     {
@@ -10196,7 +10216,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_laboratory_logo_field_validation_priority_and_ils_fallback_are_wired",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_laboratory_logo_field_validation_priority_and_ils_fallback_are_wired()"
     },
     {
@@ -10206,7 +10226,7 @@
       "source_location": "L98",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_test_assets_routes_and_deferred_features_remain_scoped",
-      "community": 45,
+      "community": 14,
       "norm_label": ".test_assets_routes_and_deferred_features_remain_scoped()"
     },
     {
@@ -10216,7 +10236,7 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_router",
-      "community": 45,
+      "community": 14,
       "norm_label": ".router()"
     },
     {
@@ -10226,7 +10246,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_compound",
-      "community": 45,
+      "community": 14,
       "norm_label": ".compound()"
     },
     {
@@ -10236,7 +10256,7 @@
       "source_location": "L107",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_complete_test",
-      "community": 45,
+      "community": 14,
       "norm_label": ".complete_test()"
     },
     {
@@ -10246,7 +10266,7 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_incoming_test",
-      "community": 45,
+      "community": 14,
       "norm_label": ".incoming_test()"
     },
     {
@@ -10256,7 +10276,7 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_full_results",
-      "community": 45,
+      "community": 14,
       "norm_label": ".full_results()"
     },
     {
@@ -10266,7 +10286,7 @@
       "source_location": "L110",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_image",
-      "community": 45,
+      "community": 14,
       "norm_label": ".image()"
     },
     {
@@ -10276,7 +10296,7 @@
       "source_location": "L111",
       "_origin": "ast",
       "id": "tests_test_coa_4f_pepselect_coa_archive_coa_4f_test_image_downsize_filter",
-      "community": 45,
+      "community": 14,
       "norm_label": ".image_downsize_filter()"
     },
     {
@@ -10826,7 +10846,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "pepselect_coa_archive_tests_test_coa_5b_1_php_tests_test_coa_5b_1",
-      "community": 39,
+      "community": 14,
       "norm_label": "test-coa-5b-1.php"
     },
     {
@@ -10836,7 +10856,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test",
-      "community": 39,
+      "community": 14,
       "norm_label": "pepselect_coa_archive_coa_5b_1_test"
     },
     {
@@ -10846,7 +10866,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_set_up",
-      "community": 39,
+      "community": 14,
       "norm_label": ".set_up()"
     },
     {
@@ -10856,7 +10876,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_tear_down",
-      "community": 39,
+      "community": 14,
       "norm_label": ".tear_down()"
     },
     {
@@ -10866,7 +10886,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_active_and_featured_explanations_are_exact",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_active_and_featured_explanations_are_exact()"
     },
     {
@@ -10876,7 +10896,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_inactive_featured_compound_and_its_tests_are_retained_but_not_public",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_inactive_featured_compound_and_its_tests_are_retained_but_not_public()"
     },
     {
@@ -10886,7 +10906,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_stage_validation_matches_batch_identity_matrix",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_stage_validation_matches_batch_identity_matrix()"
     },
     {
@@ -10896,7 +10916,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_title_rules_cover_early_verification_complete_approved_and_failed",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_title_rules_cover_early_verification_complete_approved_and_failed()"
     },
     {
@@ -10906,7 +10926,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_batch_change_updates_canonical_url_without_changing_post_slug",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_batch_change_updates_canonical_url_without_changing_post_slug()"
     },
     {
@@ -10916,7 +10936,7 @@
       "source_location": "L92",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_compound_display_name_change_updates_only_linked_test_titles",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_compound_display_name_change_updates_only_linked_test_titles()"
     },
     {
@@ -10926,7 +10946,7 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_issued_title_stays_while_incoming_title_follows_the_new_family",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_issued_title_stays_while_incoming_title_follows_the_new_family()"
     },
     {
@@ -10936,7 +10956,7 @@
       "source_location": "L141",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_title_sync_hook_and_csv_normal_save_contract_are_declared",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_title_sync_hook_and_csv_normal_save_contract_are_declared()"
     },
     {
@@ -10946,7 +10966,7 @@
       "source_location": "L157",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_post_stage",
-      "community": 39,
+      "community": 14,
       "norm_label": ".post_stage()"
     },
     {
@@ -10956,7 +10976,7 @@
       "source_location": "L158",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_validate",
-      "community": 39,
+      "community": 14,
       "norm_label": ".validate()"
     },
     {
@@ -10966,7 +10986,7 @@
       "source_location": "L159",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_compound",
-      "community": 39,
+      "community": 14,
       "norm_label": ".compound()"
     },
     {
@@ -10976,7 +10996,7 @@
       "source_location": "L160",
       "_origin": "ast",
       "id": "tests_test_coa_5b_1_pepselect_coa_archive_coa_5b_1_test_test_record",
-      "community": 39,
+      "community": 14,
       "norm_label": ".test_record()"
     },
     {
@@ -14706,7 +14726,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "tests_test_design_settings_pepselect_coa_archive_design_settings_test_test_public_number_formatter_removes_float_artifacts",
-      "community": 49,
+      "community": 10,
       "norm_label": ".test_public_number_formatter_removes_float_artifacts()"
     },
     {
@@ -15196,7 +15216,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "tests_test_frontend_pepselect_coa_archive_frontend_test_test_printed_nad500_qr_path_redirects_only_to_the_approved_batch",
-      "community": 14,
+      "community": 2,
       "norm_label": ".test_printed_nad500_qr_path_redirects_only_to_the_approved_batch()"
     },
     {
@@ -15206,7 +15226,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "tests_test_frontend_pepselect_coa_archive_frontend_test_test_legacy_numeric_retatrutide_paths_redirect_only_to_descriptive_routes",
-      "community": 14,
+      "community": 2,
       "norm_label": ".test_legacy_numeric_retatrutide_paths_redirect_only_to_descriptive_routes()"
     },
     {
@@ -16576,7 +16596,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "pepselect_coa_archive_tests_test_seo_sitemaps_php_tests_test_seo_sitemaps",
-      "community": 14,
+      "community": 59,
       "norm_label": "test-seo-sitemaps.php"
     },
     {
@@ -16586,7 +16606,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test",
-      "community": 14,
+      "community": 59,
       "norm_label": "pepselect_coa_archive_seo_sitemaps_test"
     },
     {
@@ -16596,7 +16616,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_set_up",
-      "community": 14,
+      "community": 59,
       "norm_label": ".set_up()"
     },
     {
@@ -16606,7 +16626,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_public_compound_and_report_use_real_testing_routes",
-      "community": 14,
+      "community": 59,
       "norm_label": ".test_public_compound_and_report_use_real_testing_routes()"
     },
     {
@@ -16616,7 +16636,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_private_invalid_and_ambiguous_records_are_excluded",
-      "community": 14,
+      "community": 59,
       "norm_label": ".test_private_invalid_and_ambiguous_records_are_excluded()"
     },
     {
@@ -16626,7 +16646,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_empty_compound_is_excluded_and_archive_is_added_once",
-      "community": 14,
+      "community": 59,
       "norm_label": ".test_empty_compound_is_excluded_and_archive_is_added_once()"
     },
     {
@@ -16636,7 +16656,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_compound",
-      "community": 14,
+      "community": 59,
       "norm_label": ".compound()"
     },
     {
@@ -16646,7 +16666,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "tests_test_seo_sitemaps_pepselect_coa_archive_seo_sitemaps_test_test_record",
-      "community": 14,
+      "community": 59,
       "norm_label": ".test_record()"
     },
     {
@@ -19143,6 +19163,17 @@
       "source_location": "L70",
       "weight": 1.0,
       "source": "includes_class_upgrade_upgrade_migrate_archive_catalog_copy",
+      "target": "coa_refinement_render_get_option"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "includes_class_upgrade_upgrade_migrate_archive_seo_title",
       "target": "coa_refinement_render_get_option"
     },
     {
@@ -28678,6 +28709,17 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
+      "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "includes_class_upgrade_upgrade_migrate_archive_seo_title",
+      "target": "includes_class_design_settings_design_settings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
       "source_file": "pepselect-coa-archive/tests/test-design-editor.php",
       "source_location": "L10",
       "weight": 1.0,
@@ -29856,6 +29898,16 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
+      "source_location": "L344",
+      "weight": 1.0,
+      "source": "includes_class_frontend_template_loader_frontend_template_loader",
+      "target": "includes_class_frontend_template_loader_frontend_template_loader_history_title_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
       "source_location": "L98",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -30293,6 +30345,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
+      "source_location": "L207",
+      "weight": 1.0,
+      "source": "includes_class_frontend_template_loader_frontend_template_loader_seo_data",
+      "target": "includes_class_frontend_template_loader_frontend_template_loader_history_title_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pepselect-coa-archive/includes/class-frontend-template-loader.php",
       "source_location": "L203",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -30504,9 +30567,9 @@
       "source_file": "pepselect-coa-archive/includes/class-frontend-view-model.php",
       "source_location": "L568",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_frontend_view_model_frontend_view_model",
-      "target": "includes_class_frontend_view_model_frontend_view_model_earlier_documents",
-      "confidence_score": 1.0
+      "target": "includes_class_frontend_view_model_frontend_view_model_earlier_documents"
     },
     {
       "relation": "method",
@@ -31482,9 +31545,9 @@
       "source_file": "pepselect-coa-archive/includes/class-frontend-view-model.php",
       "source_location": "L361",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_frontend_view_model_frontend_view_model_report",
-      "target": "includes_class_frontend_view_model_frontend_view_model_earlier_documents",
-      "confidence_score": 1.0
+      "target": "includes_class_frontend_view_model_frontend_view_model_earlier_documents"
     },
     {
       "relation": "calls",
@@ -32032,9 +32095,9 @@
       "source_file": "pepselect-coa-archive/includes/class-frontend-view-model.php",
       "source_location": "L577",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_frontend_view_model_frontend_view_model_earlier_documents",
-      "target": "includes_class_frontend_view_model_frontend_view_model_date_label",
-      "confidence_score": 1.0
+      "target": "includes_class_frontend_view_model_frontend_view_model_date_label"
     },
     {
       "relation": "calls",
@@ -32043,9 +32106,9 @@
       "source_file": "pepselect-coa-archive/includes/class-frontend-view-model.php",
       "source_location": "L576",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_frontend_view_model_frontend_view_model_earlier_documents",
-      "target": "includes_class_frontend_view_model_frontend_view_model_http_url",
-      "confidence_score": 1.0
+      "target": "includes_class_frontend_view_model_frontend_view_model_http_url"
     },
     {
       "relation": "calls",
@@ -32054,9 +32117,9 @@
       "source_file": "pepselect-coa-archive/includes/class-frontend-view-model.php",
       "source_location": "L575",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "includes_class_frontend_view_model_frontend_view_model_earlier_documents",
-      "target": "includes_class_frontend_view_model_frontend_view_model_pdf_url",
-      "confidence_score": 1.0
+      "target": "includes_class_frontend_view_model_frontend_view_model_pdf_url"
     },
     {
       "relation": "calls",
@@ -36610,6 +36673,16 @@
       "confidence_score": 1.0,
       "source": "includes_class_upgrade_upgrade",
       "target": "includes_class_upgrade_upgrade_migrate_archive_catalog_copy"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pepselect-coa-archive/includes/class-upgrade.php",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "includes_class_upgrade_upgrade",
+      "target": "includes_class_upgrade_upgrade_migrate_archive_seo_title",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -53808,9 +53881,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026",
-      "target": "docs_retest_publication_2026_12_16_deployed_december_16_2026_eastern_time",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_deployed_december_16_2026_eastern_time"
     },
     {
       "relation": "contains",
@@ -53818,9 +53891,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_retest_publication_candidate_december_16_2026",
-      "target": "docs_retest_publication_2026_12_16_original_layout_verified_on_december_16_2026",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_original_layout_verified_on_december_16_2026"
     },
     {
       "relation": "contains",
@@ -53838,9 +53911,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L91",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_deployed_december_16_2026_eastern_time",
-      "target": "docs_retest_publication_2026_12_16_installation_and_recovery",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_installation_and_recovery"
     },
     {
       "relation": "contains",
@@ -53848,9 +53921,9 @@
       "source_file": "docs/RETEST_PUBLICATION_2026-12-16.md",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_retest_publication_2026_12_16_deployed_december_16_2026_eastern_time",
-      "target": "docs_retest_publication_2026_12_16_joint_checks",
-      "confidence_score": 1.0
+      "target": "docs_retest_publication_2026_12_16_joint_checks"
     },
     {
       "relation": "contains",
@@ -55154,5 +55227,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "02a65d51786f2415e2908ff248e0ad6f5ab840b1"
+  "built_at_commit": "af77ce2ee3392a06e0a4245f58f6d6da48a09f03"
 }
