@@ -4,7 +4,7 @@ Tags: certificate of analysis, laboratory testing, quality documentation
 Requires at least: 6.5
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 0.7.32
+Stable tag: 0.7.33
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -66,8 +66,14 @@ Private access/verification metadata and internal product relationship fields re
 
 == Changelog ==
 
-= 0.7.32 =
+= 0.7.33 =
 * Link earlier published COAs beside the latest report on the same batch page.
+
+= 0.7.32 =
+* /testing/ compound cards: the vial photo now links to that compound's report history, the same page as the compound name. Batch pills and the other card links are unchanged.
+* /testing/ search title and meta description updated for lab test results and batch lookup.
+* Compound history page titles add the strength unit when the name ends in a bare strength number (3G-RT 10 becomes 3G-RT 10mg). Names that already include a unit are unchanged.
+* /testing/ heading default becomes "Peptide COA library: lab test results for every batch". On upgrade the saved heading changes only if it is still the previous default.
 
 = 0.7.31 =
 * Add explicit, authenticated testing-round publication on the existing batch URL, with immutable published history and idempotent retries.

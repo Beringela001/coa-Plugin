@@ -195,8 +195,8 @@ final class Frontend_Template_Loader {
 		$archive_label = __( 'Certificate of Analysis Archive', 'pepselect-coa-archive' );
 		if ( 'archive' === $context['view'] ) {
 			return array(
-				'title' => sprintf( __( 'Peptide COA Archive: Search by Compound & Batch | %s', 'pepselect-coa-archive' ), $site ),
-				'description' => __( 'Browse Pep Select Certificates of Analysis and batch documentation by compound and batch.', 'pepselect-coa-archive' ),
+				'title' => sprintf( __( 'Peptide COA Library and Lab Test Results by Batch | %s', 'pepselect-coa-archive' ), $site ),
+				'description' => __( 'Look up third-party lab test results (COAs) for every Pep Select batch. Search by compound name or the batch code on your vial, and see purity and test dates.', 'pepselect-coa-archive' ),
 				'breadcrumbs' => array( $archive_label ),
 			);
 		}
@@ -204,7 +204,7 @@ final class Frontend_Template_Loader {
 		if ( ! $name ) { return array(); }
 		if ( 'compound' === $context['view'] ) {
 			return array(
-				'title' => sprintf( __( '%1$s COAs & Batch History | %2$s', 'pepselect-coa-archive' ), $name, $site ),
+				'title' => sprintf( __( '%1$s COAs & Batch History | %2$s', 'pepselect-coa-archive' ), $this->history_title_name( $name, $context ), $site ),
 				'description' => sprintf( __( 'View Pep Select Certificates of Analysis and batch documentation for %s.', 'pepselect-coa-archive' ), $name ),
 				'breadcrumbs' => array( $archive_label, $name ),
 			);
@@ -329,6 +329,27 @@ final class Frontend_Template_Loader {
 		$variable = array( '@type' => 'PropertyValue', 'name' => $name, 'value' => $value );
 		if ( '' !== trim( (string) $unit ) ) { $variable['unitText'] = trim( (string) $unit ); }
 		$variables[] = $variable;
+	}
+
+	/**
+	 * 0.7.32: history page titles show the strength unit when the listing name ends in a bare
+	 * strength number ("3G-RT 10" becomes "3G-RT 10mg"). Names that already carry a unit
+	 * (mg, mcg, g, mL, IU, mg/mL) and names without a trailing strength are left unchanged.
+	 * Titles only: visible headings, breadcrumbs, schema names, slugs, and stored data are untouched.
+	 *
+	 * @param string $name    Listing name used in the title.
+	 * @param array  $context Route context.
+	 * @return string
+	 */
+	private function history_title_name( $name, $context ) {
+		$name     = trim( (string) $name );
+		$compound = isset( $context['compound'] ) && is_array( $context['compound'] ) ? $context['compound'] : array();
+		$strength = isset( $compound['strength_value_display'] ) ? trim( (string) $compound['strength_value_display'] ) : '';
+		$unit     = isset( $compound['strength_unit'] ) ? trim( (string) $compound['strength_unit'] ) : '';
+		if ( '' === $name || '' === $strength || '' === $unit || ! is_numeric( $strength ) ) { return $name; }
+		if ( preg_match( '/\d\s*(?:mg\s*\/\s*ml|mcg|mg|ml|iu|g)(?![a-z0-9-])/i', $name ) ) { return $name; }
+		if ( ! preg_match( '/(?:^|\s)' . preg_quote( $strength, '/' ) . '$/', $name ) ) { return $name; }
+		return $name . ( 'ml' === strtolower( $unit ) ? 'mL' : $unit );
 	}
 
 	/** Uses the listing name already chosen for this compound. @param array $context Route context. @return string */

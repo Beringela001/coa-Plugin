@@ -1,6 +1,8 @@
 <?php if ( ! defined( 'ABSPATH' ) ) { exit; } ?>
 <article class="ps-coa-card ps-coa-compound-card">
 	<div class="ps-coa-compound-card__media">
+		<?php // 0.7.32: the vial photo opens the same report history as the compound name. Hidden from keyboard and screen readers because the name link beside it already covers that destination. ?>
+		<a class="ps-coa-compound-card__media-link" href="<?php echo esc_url( $compound['url'] ); ?>" tabindex="-1" aria-hidden="true">
 		<?php if ( $compound['compound_image_id'] ) : ?>
 			<?php echo wp_get_attachment_image( $compound['compound_image_id'], 'large', false, array( 'alt' => $compound['compound_image_alt'], 'loading' => 'lazy', 'sizes' => '(max-width: 640px) calc(100vw - 32px), (max-width: 1023px) 50vw, 33vw' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Core returns escaped attachment markup. ?>
 		<?php elseif ( $compound['compound_image_url'] ) : ?>
@@ -8,6 +10,7 @@
 		<?php else : ?>
 			<span class="ps-coa-image-fallback" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M18 5h12v5l-2 3v5.5c5.5 1.7 9.5 6.8 9.5 12.8V39c0 2.2-1.8 4-4 4h-19c-2.2 0-4-1.8-4-4v-7.7c0-6 4-11.1 9.5-12.8V13l-2-3V5Z"/><path d="M16 30h16"/></svg></span>
 		<?php endif; ?>
+		</a>
 	</div>
 	<div class="ps-coa-compound-card__body">
 		<h2><a href="<?php echo esc_url( $compound['url'] ); ?>"><?php echo esc_html( $compound['public_name'] ); ?></a></h2>

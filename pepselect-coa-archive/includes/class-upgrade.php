@@ -11,6 +11,7 @@ final class Upgrade {
 	public static function maybe_upgrade() {
 		if ( PEPSELECT_COA_ARCHIVE_VERSION === get_option( self::VERSION_OPTION ) ) { return; }
 		self::migrate_archive_catalog_copy();
+		self::migrate_archive_seo_title();
 		self::migrate_legacy_retatrutide_slug();
 		( new Product_Matching( new Dependencies() ) )->backfill_existing_links();
 		Archive_Cache::invalidate();
@@ -63,6 +64,22 @@ final class Upgrade {
 		if ( $existing && (int) $existing->ID !== (int) $compound->ID ) { return; }
 
 		wp_update_post( array( 'ID' => $compound->ID, 'post_name' => 'retatrutide-10mg' ) );
+	}
+
+	/**
+	 * 0.7.32: replaces the saved /testing/ heading only while it is still the previous default
+	 * ("Every batch has a permanent address."). A heading customized in Design & Copy is kept.
+	 * Runs once per version change, after migrate_archive_catalog_copy().
+	 *
+	 * @return void
+	 */
+	private static function migrate_archive_seo_title() {
+		$settings = get_option( Design_Settings::OPTION, array() );
+		if ( ! is_array( $settings ) || ! isset( $settings['archive_title'] ) ) { return; }
+		if ( 'Every batch has a permanent address.' !== trim( (string) $settings['archive_title'] ) ) { return; }
+		$settings['archive_title'] = 'Peptide COA library: lab test results for every batch';
+		update_option( Design_Settings::OPTION, $settings, false );
+		Design_Settings::clear_cache();
 	}
 
 	/** Replaces only untouched legacy archive defaults while preserving customized copy. @return void */
